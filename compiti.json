@@ -104,7 +104,8 @@
   "argomento": "Medioevo",
   "titolo": "I Vichinghi e i Normanni",
   "descrizione": "17 domande con risposta",
-  "file": "vichinghi-normanni.html"
+  "file": "vichinghi-normanni.html",
+  "test": false
  },
  {
   "per": "2026-12-03",
@@ -113,6 +114,7 @@
   "argomento": "Medioevo",
   "titolo": "Il sistema feudale",
   "descrizione": "44 domande con risposta",
-  "file": "sistema-feudale.html"
+  "file": "sistema-feudale.html",
+  "test": false
  }
 ]

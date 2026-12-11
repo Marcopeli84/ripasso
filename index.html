@@ -32,7 +32,14 @@ function mostra(){
  const q=$("q").value.trim().toLowerCase(),o=$("ord").value;
  const l=tutti.filter(c=>FILTRI.every(k=>!$(k).value||c[k]===$(k).value)&&(!$("stato").value||($("stato").value==="fatti")===!!prog(c.file).fatto)&&[c.titolo,c.descrizione,c.materia,c.argomento,data(c.per)].join(" ").toLowerCase().includes(q));
  l.sort((a,b)=>o==="nuovi"?b.per.localeCompare(a.per):o==="vecchi"?a.per.localeCompare(b.per):a[o].localeCompare(b[o],"it")||b.per.localeCompare(a.per));
- $("lista").replaceChildren(...l.map(c=>{const a=el("a","");a.className="card";a.href=c.file;a.append(el("small",(c.creato?"Creato ":"Per ")+data(c.per)),el("b",(prog(c.file).fatto?"✅ ":"")+c.titolo),el("small",c.materia+" · "+c.argomento),el("div",c.descrizione));const p=prog(c.file);if(p.ultimo!=null)a.append(el("small","Ultimo test "+p.ultimo+"% · migliore "+p.migliore+"%"));return a}));
+ $("lista").replaceChildren(...l.map(c=>{const d=el("div","");d.className="card";const a=el("a","");a.href=c.file;a.style.cssText="display:block;color:inherit;text-decoration:none";const p=prog(c.file);
+  a.append(el("small",(c.creato?"Creato ":"Per ")+data(c.per)),el("b",c.titolo),el("small",c.materia+" · "+c.argomento),el("div",c.descrizione));
+  const r=el("div","");r.style.cssText="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:10px";
+  const b=el("button",p.fatto?"✅ Fatto":"⬜ Da fare");b.type="button";b.style.fontWeight="600";if(p.fatto)b.style.background="#e2f4e9";
+  b.onclick=()=>{const s=prog(c.file);s.fatto=!s.fatto;s.data=new Date().toISOString().slice(0,10);try{localStorage.setItem("ripasso:"+c.file,JSON.stringify(s))}catch(e){}mostra()};
+  r.append(b);
+  if(c.test!==false){const t=el("span",p.ultimo!=null?"Test: "+p.ultimo+"% (migliore "+p.migliore+"%)":"Test: non ancora fatto");t.style.color="#5b6b82";r.append(t)}
+  d.append(a,r);return d}));
  if(!l.length)$("lista").append(el("p","Nessun compito con questi filtri."));
 }
 fetch("compiti.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{
