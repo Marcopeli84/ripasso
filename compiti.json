@@ -87,5 +87,23 @@
   "titolo": "Il metodo scientifico",
   "descrizione": "Quiz",
   "file": "metodo-scientifico.html"
+ },
+ {
+  "per": "2026-12-03",
+  "creato": true,
+  "materia": "Storia",
+  "argomento": "Medioevo",
+  "titolo": "I Vichinghi e i Normanni",
+  "descrizione": "17 domande con risposta",
+  "file": "vichinghi-normanni.html"
+ },
+ {
+  "per": "2026-12-03",
+  "creato": true,
+  "materia": "Storia",
+  "argomento": "Medioevo",
+  "titolo": "Il sistema feudale",
+  "descrizione": "44 domande con risposta",
+  "file": "sistema-feudale.html"
  }
 ]
