@@ -75,5 +75,5 @@ function answer(n){const Q=order[i],btns=stage.querySelectorAll(".opt");btns.for
 function end(){hud();document.getElementById("fill").style.width="100%";const t=order.length,r=score/t;const msg=r===1?"Perfetto! Sai la pagina alla perfezione.":r>=.8?"Bravissima! Ancora un piccolo ripasso e ci sei.":r>=.5?"Buon lavoro! Rileggi le risposte sbagliate e riprova.":"Rileggi con calma la pagina e riprova: ce la fai!";stage.innerHTML=`<section class="card result"><div class="score">${score}/${t}</div><p class="msg">${msg}</p>${wrong.length?`<div class="review"><span>Da ripassare:</span>${wrong.map(w=>`<div>${w.e}</div>`).join("")}</div>`:""}<button class="btn" id="again">Rifai il quiz</button></section>`;document.getElementById("again").addEventListener("click",start)}
 start();
 </script>
-</body>
+<script src="progress.js"></script></body>
 </html>

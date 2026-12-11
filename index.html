@@ -19,18 +19,20 @@ button{font:inherit;border:2px solid #cdd8e8;border-radius:10px;background:#fff;
 <label>Data<select id="per"></select></label>
 <label>Materia<select id="materia"></select></label>
 <label>Argomento<select id="argomento"></select></label>
+<label>Stato<select id="stato"><option value="">Tutti</option><option value="da">Da fare</option><option value="fatti">Fatti</option></select></label>
 <label>Ordina per<select id="ord"><option value="nuovi">Data (più recenti)</option><option value="vecchi">Data (più vecchi)</option><option value="materia">Materia</option><option value="argomento">Argomento</option><option value="titolo">Titolo</option></select></label>
 </div><button id="reset" type="button">Togli i filtri</button><div id="lista" aria-live="polite"></div></main>
 <script>
 const $=id=>document.getElementById(id),FILTRI=["per","materia","argomento"];
 const data=d=>new Date(d+"T12:00").toLocaleDateString("it-IT",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+const prog=f=>{try{return JSON.parse(localStorage.getItem("ripasso:"+f)||"{}")}catch(e){return{}}};
 const el=(tag,testo)=>{const e=document.createElement(tag);e.textContent=testo;return e};
 let tutti=[];
 function mostra(){
  const q=$("q").value.trim().toLowerCase(),o=$("ord").value;
- const l=tutti.filter(c=>FILTRI.every(k=>!$(k).value||c[k]===$(k).value)&&[c.titolo,c.descrizione,c.materia,c.argomento,data(c.per)].join(" ").toLowerCase().includes(q));
+ const l=tutti.filter(c=>FILTRI.every(k=>!$(k).value||c[k]===$(k).value)&&(!$("stato").value||($("stato").value==="fatti")===!!prog(c.file).fatto)&&[c.titolo,c.descrizione,c.materia,c.argomento,data(c.per)].join(" ").toLowerCase().includes(q));
  l.sort((a,b)=>o==="nuovi"?b.per.localeCompare(a.per):o==="vecchi"?a.per.localeCompare(b.per):a[o].localeCompare(b[o],"it")||b.per.localeCompare(a.per));
- $("lista").replaceChildren(...l.map(c=>{const a=el("a","");a.className="card";a.href=c.file;a.append(el("small",(c.creato?"Creato ":"Per ")+data(c.per)),el("b",c.titolo),el("small",c.materia+" · "+c.argomento),el("div",c.descrizione));return a}));
+ $("lista").replaceChildren(...l.map(c=>{const a=el("a","");a.className="card";a.href=c.file;a.append(el("small",(c.creato?"Creato ":"Per ")+data(c.per)),el("b",(prog(c.file).fatto?"✅ ":"")+c.titolo),el("small",c.materia+" · "+c.argomento),el("div",c.descrizione));const p=prog(c.file);if(p.ultimo!=null)a.append(el("small","Ultimo test "+p.ultimo+"% · migliore "+p.migliore+"%"));return a}));
  if(!l.length)$("lista").append(el("p","Nessun compito con questi filtri."));
 }
 fetch("compiti.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{
@@ -42,5 +44,6 @@ fetch("compiti.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{
  mostra();
 }).catch(()=>$("lista").append(el("p","Elenco non disponibile: riprova con la connessione attiva.")));
 document.querySelector(".f").addEventListener("input",mostra);
-$("reset").onclick=()=>{[...FILTRI,"q"].forEach(k=>$(k).value="");$("ord").value="nuovi";mostra()};
-</script></body></html>
+$("reset").onclick=()=>{[...FILTRI,"q"].forEach(k=>$(k).value="");$("ord").value="nuovi";$("stato").value="";mostra()};
+addEventListener("pageshow",()=>{if(tutti.length)mostra()});
+</script><script src="progress.js"></script></body></html>
