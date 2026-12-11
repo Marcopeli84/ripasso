@@ -13,7 +13,13 @@ input.ok:checked+label{background:#e2f4e9;border-color:#1f8a4c}input.no:checked+
 .f select,.f input{font:inherit;width:100%;margin-top:4px;padding:8px;border:2px solid #cdd8e8;border-radius:10px;background:#fff;color:#1d2a3d}
 a.card{display:block;color:inherit;text-decoration:none}a.card b{color:#2f6fd6;font-size:22px}small{display:block;color:#5b6b82}
 button{font:inherit;border:2px solid #cdd8e8;border-radius:10px;background:#fff;color:#1d2a3d;padding:8px 14px}
-</style></head><body><main><h1>Ripasso</h1><p class="c">Scegli cosa ripassare.</p>
+body{background:#f5f4ff!important}h1{color:#26215C}
+.card{border:0!important;border-bottom:5px solid #AFA9EC!important;border-radius:20px!important}
+a.card b,.card a b{color:#26215C!important;font-size:21px}small{color:#534AB7!important}
+.f select,.f input{border-color:#CECBF6!important;border-radius:14px!important}
+.st{font-size:22px;letter-spacing:2px;color:#534AB7}.pill{background:#CECBF6;color:#26215C;border-radius:99px;padding:4px 12px;font-size:14px;font-weight:600}
+@media(prefers-color-scheme:dark){body{background:#141a24!important;color:#e7edf6}h1,a.card b,.card a b{color:#CECBF6!important}.card{background:#1a2230!important;border-bottom-color:#534AB7!important}small{color:#AFA9EC!important}.f select,.f input,button{background:#1a2230;color:#e7edf6}.pill{background:#3C3489;color:#EEEDFE}}
+</style></head><body><main><h1>Ripasso ⭐</h1><p class="c">Scegli cosa ripassare e conquista le stelle!</p>
 <div class="f">
 <label>Cerca<input id="q" type="search"></label>
 <label>Data<select id="per"></select></label>
@@ -40,7 +46,8 @@ function mostra(){
   const r=el("div","");r.style.cssText="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:10px";
   const b=sw(p.fatto,v=>{const s=prog(c.file);s.fatto=v;s.data=new Date().toISOString().slice(0,10);try{localStorage.setItem("ripasso:"+c.file,JSON.stringify(s))}catch(e){}});
   r.append(b);
-  if(c.test!==false){const t=el("span",p.ultimo!=null?"Test: "+p.ultimo+"% (migliore "+p.migliore+"%)":"Test: non ancora fatto");t.style.color="#5b6b82";r.append(t)}
+  if(c.test!==false){const n=p.ultimo==null?0:p.migliore>=90?3:p.migliore>=60?2:1;const t=el("span","");t.className="st";t.textContent="★".repeat(n)+"☆".repeat(3-n);r.append(t);
+   const q=el("span",p.ultimo!=null?(p.migliore>=90?"Bravo! ":"")+p.migliore+"%":"Test da fare");q.className="pill";r.append(q)}
   d.append(a,r);return d}));
  if(!l.length)$("lista").append(el("p","Nessun compito con questi filtri."));
 }

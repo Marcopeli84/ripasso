@@ -12,7 +12,7 @@ var s=leggi(),bar,btn,info;
 function disegna(){
  var n=sw(s.fatto,function(v){s=leggi();s.fatto=v;s.data=new Date().toISOString().slice(0,10);salva(s)});
  btn.replaceChildren(n);
- info.textContent=s.ultimo==null?"":"Ultimo test "+s.ultimo+"% · migliore "+s.migliore+"%";
+ info.textContent=s.ultimo==null?"":"★".repeat(s.migliore>=90?3:s.migliore>=60?2:1)+" Ultimo "+s.ultimo+"% · migliore "+s.migliore+"%";
 }
 function punteggio(p,fine){
  s=leggi();s.ultimo=p;s.migliore=Math.max(p,s.migliore||0);if(fine)s.fatto=true;salva(s);disegna();
@@ -25,8 +25,9 @@ function esercizi(){
  var ris=n.filter(function(k){return g[k].some(function(r){return r.checked})}).length;punteggio(Math.round(ok/n.length*100),ris===n.length);
 }
 function avvia(){
+ var st=document.createElement("style");st.textContent=".card{border-radius:20px!important;border-bottom:5px solid #AFA9EC!important}h1{color:#26215C}@media(prefers-color-scheme:dark){h1{color:#CECBF6}}";document.head.append(st);
  bar=document.createElement("div");
- bar.style.cssText="position:fixed;left:0;right:0;bottom:0;z-index:9;display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap;padding:8px 12px;background:rgba(246,248,251,.96);border-top:1px solid #cdd8e8;font:14px system-ui,sans-serif;color:#1d2a3d";
+ bar.style.cssText="position:fixed;left:0;right:0;bottom:0;z-index:9;display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap;padding:8px 12px;background:rgba(245,244,255,.97);border-top:3px solid #AFA9EC;border-radius:18px 18px 0 0;font:14px system-ui,sans-serif;color:#1d2a3d";
  btn=document.createElement("div");
  info=document.createElement("span");
  bar.append(btn,info);document.body.append(bar);
