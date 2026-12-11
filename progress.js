@@ -22,7 +22,7 @@ function esercizi(){
  var n=Object.keys(g).filter(function(k){return g[k].some(function(r){return r.classList.contains("ok")})});
  if(!n.length)return;
  var ok=n.filter(function(k){return g[k].some(function(r){return r.checked&&r.classList.contains("ok")})}).length;
- punteggio(Math.round(ok/n.length*100),ok===n.length);
+ var ris=n.filter(function(k){return g[k].some(function(r){return r.checked})}).length;punteggio(Math.round(ok/n.length*100),ris===n.length);
 }
 function avvia(){
  bar=document.createElement("div");
