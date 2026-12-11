@@ -7,4 +7,40 @@ textarea,input[type=text]{font:inherit;width:100%;border:2px solid #cdd8e8;borde
 label{border:2px solid #cdd8e8;border-radius:10px;padding:10px 16px;cursor:pointer;background:#f6f8fb}
 .fb{display:none;width:100%;border-radius:10px;padding:8px 14px}
 input.ok:checked+label{background:#e2f4e9;border-color:#1f8a4c}input.no:checked+label{background:#fde9de;border-color:#c2410c}
-.opts:has(input.ok:checked) .fb.si{display:block;background:#e2f4e9}.opts:has(input.no:checked) .fb.nn{display:block;background:#fde9de}</style></head><body><main><h1>Ripasso</h1><p class="c">Scegli l'argomento.</p><h2>Grammatica</h2><div class="card"><a href="verbi.html"><b>I verbi</b></a><br>Domande, esempi ed esercizi</div></main></body></html>
+.opts:has(input.ok:checked) .fb.si{display:block;background:#e2f4e9}.opts:has(input.no:checked) .fb.nn{display:block;background:#fde9de}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:14px 0}
+.f label{border:0;padding:0;background:none;font-size:14px;color:#5b6b82}
+.f select,.f input{font:inherit;width:100%;margin-top:4px;padding:8px;border:2px solid #cdd8e8;border-radius:10px;background:#fff;color:#1d2a3d}
+a.card{display:block;color:inherit;text-decoration:none}a.card b{color:#2f6fd6;font-size:22px}small{display:block;color:#5b6b82}
+button{font:inherit;border:2px solid #cdd8e8;border-radius:10px;background:#fff;color:#1d2a3d;padding:8px 14px}
+</style></head><body><main><h1>Ripasso</h1><p class="c">Scegli cosa ripassare.</p>
+<div class="f">
+<label>Cerca<input id="q" type="search"></label>
+<label>Per il giorno<select id="per"></select></label>
+<label>Materia<select id="materia"></select></label>
+<label>Argomento<select id="argomento"></select></label>
+<label>Ordina per<select id="ord"><option value="nuovi">Data (più recenti)</option><option value="vecchi">Data (più vecchi)</option><option value="materia">Materia</option><option value="argomento">Argomento</option><option value="titolo">Titolo</option></select></label>
+</div><button id="reset" type="button">Togli i filtri</button><div id="lista" aria-live="polite"></div></main>
+<script>
+const $=id=>document.getElementById(id),FILTRI=["per","materia","argomento"];
+const data=d=>new Date(d+"T12:00").toLocaleDateString("it-IT",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+const el=(tag,testo)=>{const e=document.createElement(tag);e.textContent=testo;return e};
+let tutti=[];
+function mostra(){
+ const q=$("q").value.trim().toLowerCase(),o=$("ord").value;
+ const l=tutti.filter(c=>FILTRI.every(k=>!$(k).value||c[k]===$(k).value)&&[c.titolo,c.descrizione,c.materia,c.argomento,data(c.per)].join(" ").toLowerCase().includes(q));
+ l.sort((a,b)=>o==="nuovi"?b.per.localeCompare(a.per):o==="vecchi"?a.per.localeCompare(b.per):a[o].localeCompare(b[o],"it")||b.per.localeCompare(a.per));
+ $("lista").replaceChildren(...l.map(c=>{const a=el("a","");a.className="card";a.href=c.file;a.append(el("small","Per "+data(c.per)),el("b",c.titolo),el("small",c.materia+" · "+c.argomento),el("div",c.descrizione));return a}));
+ if(!l.length)$("lista").append(el("p","Nessun compito con questi filtri."));
+}
+fetch("compiti.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{
+ tutti=j;
+ for(const k of FILTRI){
+  const v=[...new Set(j.map(c=>c[k]))].sort((a,b)=>k==="per"?b.localeCompare(a):a.localeCompare(b,"it"));
+  $(k).append(new Option(k==="per"?"Tutti i giorni":"Tutto",""),...v.map(x=>new Option(k==="per"?data(x):x,x)));
+ }
+ mostra();
+}).catch(()=>$("lista").append(el("p","Elenco non disponibile: riprova con la connessione attiva.")));
+document.querySelector(".f").addEventListener("input",mostra);
+$("reset").onclick=()=>{[...FILTRI,"q"].forEach(k=>$(k).value="");$("ord").value="nuovi";mostra()};
+</script></body></html>
