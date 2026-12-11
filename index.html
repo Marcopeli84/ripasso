@@ -26,6 +26,9 @@ button{font:inherit;border:2px solid #cdd8e8;border-radius:10px;background:#fff;
 const $=id=>document.getElementById(id),FILTRI=["per","materia","argomento"];
 const data=d=>new Date(d+"T12:00").toLocaleDateString("it-IT",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
 const prog=f=>{try{return JSON.parse(localStorage.getItem("ripasso:"+f)||"{}")}catch(e){return{}}};
+function sw(on,cb){var l=document.createElement("label");l.style.cssText="display:inline-flex;align-items:center;gap:8px;cursor:pointer;font-weight:600";var i=document.createElement("input");i.type="checkbox";i.checked=!!on;i.style.cssText="position:absolute;opacity:0;width:1px;height:1px";var t=document.createElement("span");var k=document.createElement("span");var x=document.createElement("span");
+function d(){t.style.cssText="position:relative;width:46px;height:26px;border-radius:13px;flex:none;transition:background .2s;background:"+(i.checked?"#1f8a4c":"#9aa8bd");k.style.cssText="position:absolute;top:3px;left:"+(i.checked?"23px":"3px")+";width:20px;height:20px;border-radius:50%;background:#fff;transition:left .2s";x.textContent=i.checked?"Fatto":"Da fare"}
+t.append(k);l.append(i,t,x);i.onchange=function(){d();cb(i.checked)};i.onfocus=function(){t.style.outline="3px solid #2f6fd6"};i.onblur=function(){t.style.outline=""};d();return l}
 const el=(tag,testo)=>{const e=document.createElement(tag);e.textContent=testo;return e};
 let tutti=[];
 function mostra(){
@@ -35,8 +38,7 @@ function mostra(){
  $("lista").replaceChildren(...l.map(c=>{const d=el("div","");d.className="card";const a=el("a","");a.href=c.file;a.style.cssText="display:block;color:inherit;text-decoration:none";const p=prog(c.file);
   a.append(el("small",(c.creato?"Creato ":"Per ")+data(c.per)),el("b",c.titolo),el("small",c.materia+" · "+c.argomento),el("div",c.descrizione));
   const r=el("div","");r.style.cssText="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:10px";
-  const b=el("button",p.fatto?"✅ Fatto":"⬜ Da fare");b.type="button";b.style.fontWeight="600";if(p.fatto)b.style.background="#e2f4e9";
-  b.onclick=()=>{const s=prog(c.file);s.fatto=!s.fatto;s.data=new Date().toISOString().slice(0,10);try{localStorage.setItem("ripasso:"+c.file,JSON.stringify(s))}catch(e){}mostra()};
+  const b=sw(p.fatto,v=>{const s=prog(c.file);s.fatto=v;s.data=new Date().toISOString().slice(0,10);try{localStorage.setItem("ripasso:"+c.file,JSON.stringify(s))}catch(e){}});
   r.append(b);
   if(c.test!==false){const t=el("span",p.ultimo!=null?"Test: "+p.ultimo+"% (migliore "+p.migliore+"%)":"Test: non ancora fatto");t.style.color="#5b6b82";r.append(t)}
   d.append(a,r);return d}));
