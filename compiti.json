@@ -1,5 +1,14 @@
 [
  {
+  "per": "2026-12-14",
+  "creato": true,
+  "materia": "Geografia",
+  "argomento": "Regioni italiane",
+  "titolo": "Veneto",
+  "descrizione": "Quiz",
+  "file": "veneto.html"
+ },
+ {
   "per": "2026-12-15",
   "materia": "Italiano",
   "argomento": "Grammatica",
