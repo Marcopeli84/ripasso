@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quiz Le forze esogene (parti sottolineate)</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Lexend:wght@400;500;600&display=swap">
+<style>
+:root{--paper:#f6f8fb;--grid:#dde6f2;--ink:#1d2a3d;--muted:#5b6b82;--accent:#2f6fd6;--card:#fff;--line:#cdd8e8;--ok:#1f8a4c;--ok-soft:#e2f4e9;--no:#c2410c;--no-soft:#fde9de;--hand:"Patrick Hand","Comic Sans MS",cursive;--body:"Lexend",system-ui,sans-serif}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--paper:#141a24;--grid:#1d2533;--ink:#e7edf6;--muted:#9aa8bd;--accent:#7aa8f5;--card:#1a2230;--line:#2c3850;--ok:#5cc98a;--ok-soft:#163324;--no:#f29a6b;--no-soft:#3a2216;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#141a24;--grid:#1d2533;--ink:#e7edf6;--muted:#9aa8bd;--accent:#7aa8f5;--card:#1a2230;--line:#2c3850;--ok:#5cc98a;--ok-soft:#163324;--no:#f29a6b;--no-soft:#3a2216;color-scheme:dark}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:22px 22px}
+.wrap{max-width:560px;margin:0 auto;padding-inline:16px;padding-block:20px 40px;display:flex;flex-direction:column;gap:18px}
+header{display:flex;flex-direction:column;gap:2px}
+.unit{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--hand);font-weight:400;font-size:34px;line-height:1.1;margin:0;text-wrap:balance}
+.progress{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.bar{flex:1;height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:14px}
+.q{font-size:19px;font-weight:600;margin:0;text-wrap:balance}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{font:inherit;color:var(--ink);text-align:left;background:var(--paper);border:2px solid var(--line);border-radius:10px;padding:12px 14px;cursor:pointer;display:flex;gap:12px;align-items:flex-start}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.opt b{font-family:var(--hand);font-size:20px;line-height:1.1;color:var(--accent);min-width:16px}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:var(--ok);background:var(--ok-soft)}.opt.ok b{color:var(--ok)}
+.opt.no{border-color:var(--no);background:var(--no-soft)}.opt.no b{color:var(--no)}
+.fb{border-radius:10px;padding:12px 14px;font-size:15px}
+.fb.ok{background:var(--ok-soft)}.fb.no{background:var(--no-soft)}
+.fb strong{font-family:var(--hand);font-size:22px;font-weight:400;display:block}
+.fb.ok strong{color:var(--ok)}.fb.no strong{color:var(--no)}
+.btn{font:inherit;font-weight:600;border:0;border-radius:10px;padding:13px 18px;background:var(--accent);color:var(--card);cursor:pointer}
+.result{text-align:center;align-items:center}
+.score{font-family:var(--hand);font-size:72px;line-height:1;color:var(--accent);font-variant-numeric:tabular-nums}
+.msg{font-size:18px;margin:0;max-width:40ch}
+.review{width:100%;text-align:left;display:flex;flex-direction:column;gap:8px;font-size:14px}
+.review div{padding:8px 12px;border-radius:8px;background:var(--no-soft)}
+.review span{color:var(--muted)}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
+</style></head><body><p style="margin:0;padding:10px 16px;font:16px system-ui"><a href="index.html" style="color:#2f6fd6">← Tutti gli argomenti</a></p>
+<div class="wrap">
+  <header><span class="unit">Unità 5 · Paesaggi in movimento · pp. 104-105 · parti sottolineate</span><h1>Le forze esogene</h1></header>
+  <div class="progress"><span id="count"></span><div class="bar"><i id="fill"></i></div><span id="pts"></span></div>
+  <main id="stage"></main>
+</div>
+<script>
+const QUESTIONS=[{"q": "Perché le forze esogene si chiamano così?", "o": ["Perché agiscono dall'esterno sulle rocce", "Perché nascono dentro la Terra", "Perché formano i vulcani", "Perché agiscono solo di notte"], "a": 0, "e": "Le forze esogene agiscono dall'esterno sulle rocce, consumandole nel corso dei millenni."}, {"q": "Quali tre azioni esercita il vento?", "o": ["Fusione, eruzione e terremoto", "Erosione, trasporto e deposito", "Dilatazione, contrazione e sgretolamento", "Piegamento, sollevamento e frattura"], "a": 1, "e": "Il vento esercita tre azioni: erosione, trasporto, deposito."}, {"q": "Che cosa fa il vento con i frammenti di roccia che asporta?", "o": ["Li scioglie", "Li trasforma in lava", "Li deposita in vaste conche", "Li sposta sottoterra"], "a": 2, "e": "Il vento asporta i frammenti fino a grande distanza e infine li deposita in vaste conche."}, {"q": "Di che cosa è all'origine il vento nei tratti di costa molto ventosi?", "o": ["Delle valli a \"V\"", "Delle dune", "Delle stalattiti", "Delle frane"], "a": 1, "e": "Il vento è all'origine anche delle dune, che caratterizzano i tratti di costa molto ventosi."}, {"q": "Che cos'è l'escursione termica?", "o": ["La caduta di una frana", "La variazione di calore", "Lo scorrere di un fiume", "Il moto delle onde"], "a": 1, "e": "L'escursione termica è la variazione di calore."}, {"q": "Che effetto ha un brusco cambio di temperatura sulle rocce?", "o": ["Le fa diventare lava", "Forma le dune", "Le sgretola alla lunga", "Crea le stalattiti"], "a": 2, "e": "Dilatazione e contrazione causano alla lunga lo sgretolamento delle rocce."}, {"q": "Perché l'acqua è l'agente esogeno per eccellenza? In che stati agisce?", "o": ["Solo allo stato liquido", "Allo stato liquido e allo stato solido", "Solo allo stato solido", "Solo nei deserti"], "a": 1, "e": "L'acqua agisce allo stato liquido (pioggia, fiumi, mari) e solido (ghiaccio e neve)."}, {"q": "Che cosa fa la pioggia con la sua azione battente?", "o": ["Asporta i frammenti meno compatti", "Asporta solo i massi più grandi", "Non asporta nulla", "Costruisce le montagne"], "a": 0, "e": "La pioggia asporta i frammenti meno compatti, che l'acqua trasporta a valle."}, {"q": "Come agiscono i fiumi impetuosi delle aree montuose? Che cosa formano?", "o": ["Dune", "Stalagmiti", "Valli a \"V\"", "Spiagge"], "a": 2, "e": "In montagna i fiumi incidono la superficie come una lama e formano valli a V."}, {"q": "Perché si chiamano valli a \"V\"?", "o": ["Hanno fondo largo e piatto", "Sono scavate dal vento", "Si formano sul mare", "Hanno pareti scoscese e fondo stretto"], "a": 3, "e": "Le valli a V hanno pareti scoscese e fondo stretto, per la loro forma."}, {"q": "Come si chiama il processo di deposito e successiva stratificazione dei detriti? Dove avviene soprattutto?", "o": ["Erosione", "Sedimentazione", "Escursione termica", "Carsismo"], "a": 1, "e": "Deposito e successiva stratificazione dei detriti si chiama sedimentazione."}, {"q": "Quali eventi naturali possono causare le forze esogene? Perché in Italia il rischio è alto?", "o": ["Perché il territorio è tutto pianeggiante", "Perché il territorio è prevalentemente collinare e montuoso", "Perché non piove mai", "Perché ci sono molti deserti"], "a": 1, "e": "Il territorio italiano, prevalentemente collinare e montuoso, ha un alto rischio per frane, valanghe e inondazioni."}, {"q": "Che cosa fanno le onde alle coste?", "o": ["Modellano solo le coste rocciose", "Modellano solo le coste sabbiose", "Non modificano le coste", "Modellano qualsiasi tipo di costa, rocciosa o sabbiosa"], "a": 3, "e": "Le onde modellano qualsiasi tipo di costa, sia rocciosa sia sabbiosa, con erosione e sedimentazione continue."}];
+const L="abcd";let order=[],i=0,score=0,wrong=[];const stage=document.getElementById("stage");
+function shuffle(a){a=[...a];for(let k=a.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a}
+function pts(){document.getElementById("pts").textContent=score+(score===1?" punto":" punti")}
+function hud(){document.getElementById("count").textContent=Math.min(i+1,order.length)+" / "+order.length;document.getElementById("fill").style.width=(i/order.length*100)+"%";pts()}
+function start(){order=QUESTIONS.map(q=>{const idx=shuffle([0,1,2,3]);return{q:q.q,e:q.e,o:idx.map(n=>q.o[n]),a:idx.indexOf(q.a)}});i=0;score=0;wrong=[];show()}
+function show(){hud();const Q=order[i];stage.innerHTML=`<section class="card"><p class="q">${Q.q}</p><div class="opts">${Q.o.map((t,n)=>`<button class="opt" id="opt${n}" data-n="${n}"><b>${L[n]}</b><span>${t}</span></button>`).join("")}</div><div id="after"></div></section>`;stage.querySelectorAll(".opt").forEach(b=>b.addEventListener("click",()=>answer(+b.dataset.n)))}
+function answer(n){const Q=order[i],btns=stage.querySelectorAll(".opt");btns.forEach(b=>b.disabled=true);btns[Q.a].classList.add("ok");const good=n===Q.a;if(good)score++;else{btns[n].classList.add("no");wrong.push(Q)}const last=i===order.length-1;document.getElementById("after").innerHTML=`<div class="fb ${good?"ok":"no"}"><strong>${good?"Giusto!":"Non proprio…"}</strong>${Q.e}</div><div style="display:flex;justify-content:flex-end;margin-top:14px"><button class="btn" id="next">${last?"Vedi il risultato":"Avanti"}</button></div>`;pts();const nx=document.getElementById("next");nx.focus();nx.addEventListener("click",()=>{i++;i<order.length?show():end()})}
+function end(){hud();document.getElementById("fill").style.width="100%";const t=order.length,r=score/t;const msg=r===1?"Perfetto! Sai la pagina alla perfezione.":r>=.8?"Bravissima! Ancora un piccolo ripasso e ci sei.":r>=.5?"Buon lavoro! Rileggi le risposte sbagliate e riprova.":"Rileggi con calma la pagina e riprova: ce la fai!";stage.innerHTML=`<section class="card result"><div class="score">${score}/${t}</div><p class="msg">${msg}</p>${wrong.length?`<div class="review"><span>Da ripassare:</span>${wrong.map(w=>`<div>${w.e}</div>`).join("")}</div>`:""}<button class="btn" id="again">Rifai il quiz</button></section>`;document.getElementById("again").addEventListener("click",start)}
+start();
+</script></body></html>

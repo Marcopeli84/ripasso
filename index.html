@@ -16,7 +16,7 @@ button{font:inherit;border:2px solid #cdd8e8;border-radius:10px;background:#fff;
 </style></head><body><main><h1>Ripasso</h1><p class="c">Scegli cosa ripassare.</p>
 <div class="f">
 <label>Cerca<input id="q" type="search"></label>
-<label>Per il giorno<select id="per"></select></label>
+<label>Data<select id="per"></select></label>
 <label>Materia<select id="materia"></select></label>
 <label>Argomento<select id="argomento"></select></label>
 <label>Ordina per<select id="ord"><option value="nuovi">Data (più recenti)</option><option value="vecchi">Data (più vecchi)</option><option value="materia">Materia</option><option value="argomento">Argomento</option><option value="titolo">Titolo</option></select></label>
@@ -30,7 +30,7 @@ function mostra(){
  const q=$("q").value.trim().toLowerCase(),o=$("ord").value;
  const l=tutti.filter(c=>FILTRI.every(k=>!$(k).value||c[k]===$(k).value)&&[c.titolo,c.descrizione,c.materia,c.argomento,data(c.per)].join(" ").toLowerCase().includes(q));
  l.sort((a,b)=>o==="nuovi"?b.per.localeCompare(a.per):o==="vecchi"?a.per.localeCompare(b.per):a[o].localeCompare(b[o],"it")||b.per.localeCompare(a.per));
- $("lista").replaceChildren(...l.map(c=>{const a=el("a","");a.className="card";a.href=c.file;a.append(el("small","Per "+data(c.per)),el("b",c.titolo),el("small",c.materia+" · "+c.argomento),el("div",c.descrizione));return a}));
+ $("lista").replaceChildren(...l.map(c=>{const a=el("a","");a.className="card";a.href=c.file;a.append(el("small",(c.creato?"Creato ":"Per ")+data(c.per)),el("b",c.titolo),el("small",c.materia+" · "+c.argomento),el("div",c.descrizione));return a}));
  if(!l.length)$("lista").append(el("p","Nessun compito con questi filtri."));
 }
 fetch("compiti.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{

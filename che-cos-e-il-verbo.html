@@ -1,0 +1,71 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body><p style="margin:0;padding:10px 16px;font:16px system-ui"><a href="index.html" style="color:#2f6fd6">← Tutti gli argomenti</a></p>
+<title>Quiz Che cos'è il verbo</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Lexend:wght@400;500;600&display=swap">
+<style>
+:root{--paper:#f6f8fb;--grid:#dde6f2;--ink:#1d2a3d;--muted:#5b6b82;--accent:#2f6fd6;--card:#fff;--line:#cdd8e8;--ok:#1f8a4c;--ok-soft:#e2f4e9;--no:#c2410c;--no-soft:#fde9de;--hand:"Patrick Hand","Comic Sans MS",cursive;--body:"Lexend",system-ui,sans-serif}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--paper:#141a24;--grid:#1d2533;--ink:#e7edf6;--muted:#9aa8bd;--accent:#7aa8f5;--card:#1a2230;--line:#2c3850;--ok:#5cc98a;--ok-soft:#163324;--no:#f29a6b;--no-soft:#3a2216;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#141a24;--grid:#1d2533;--ink:#e7edf6;--muted:#9aa8bd;--accent:#7aa8f5;--card:#1a2230;--line:#2c3850;--ok:#5cc98a;--ok-soft:#163324;--no:#f29a6b;--no-soft:#3a2216;color-scheme:dark}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:22px 22px}
+.wrap{max-width:560px;margin:0 auto;padding-inline:16px;padding-block:20px 40px;display:flex;flex-direction:column;gap:18px}
+header{display:flex;flex-direction:column;gap:2px}
+.unit{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--hand);font-weight:400;font-size:34px;line-height:1.1;margin:0;text-wrap:balance}
+.progress{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.bar{flex:1;height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:14px}
+.q{font-size:19px;font-weight:600;margin:0;text-wrap:balance}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{font:inherit;color:var(--ink);text-align:left;background:var(--paper);border:2px solid var(--line);border-radius:10px;padding:12px 14px;cursor:pointer;display:flex;gap:12px;align-items:flex-start}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.opt b{font-family:var(--hand);font-size:20px;line-height:1.1;color:var(--accent);min-width:16px}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:var(--ok);background:var(--ok-soft)}.opt.ok b{color:var(--ok)}
+.opt.no{border-color:var(--no);background:var(--no-soft)}.opt.no b{color:var(--no)}
+.fb{border-radius:10px;padding:12px 14px;font-size:15px}
+.fb.ok{background:var(--ok-soft)}.fb.no{background:var(--no-soft)}
+.fb strong{font-family:var(--hand);font-size:22px;font-weight:400;display:block}
+.fb.ok strong{color:var(--ok)}.fb.no strong{color:var(--no)}
+.btn{font:inherit;font-weight:600;border:0;border-radius:10px;padding:13px 18px;background:var(--accent);color:var(--card);cursor:pointer}
+.result{text-align:center;align-items:center}
+.score{font-family:var(--hand);font-size:72px;line-height:1;color:var(--accent);font-variant-numeric:tabular-nums}
+.msg{font-size:18px;margin:0;max-width:40ch}
+.review{width:100%;text-align:left;display:flex;flex-direction:column;gap:8px;font-size:14px}
+.review div{padding:8px 12px;border-radius:8px;background:var(--no-soft)}
+.review span{color:var(--muted)}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
+</style>
+<div class="wrap">
+  <header><span class="unit">Grammatica · Morfologia · pag. 124</span><h1>Che cos'è il verbo</h1></header>
+  <div class="progress"><span id="count"></span><div class="bar"><i id="fill"></i></div><span id="pts"></span></div>
+  <main id="stage"></main>
+</div>
+<script>
+const QUESTIONS=[
+ {q:"Che cos'è il verbo?",o:["La parte variabile del discorso che è l'elemento centrale di ogni messaggio","La parte invariabile del discorso che indica un luogo","La parola che dà il nome a persone, animali e cose","La parola che accompagna sempre il nome"],a:0,e:"Il verbo è la parte variabile del discorso che costituisce l'elemento centrale di ogni messaggio."},
+ {q:"Che cosa esprime il verbo, collocandolo nel tempo?",o:["Solo un'azione compiuta dal soggetto","Un'azione, un evento casuale, un'esistenza, un modo di essere, uno stato","Il nome di una persona o di una cosa","Solo il luogo in cui succede qualcosa"],a:1,e:"Il verbo esprime, collocandoli nel tempo, un'azione, un evento casuale, un'esistenza, un modo di essere, uno stato."},
+ {q:"Perché il verbo è l'elemento portante del discorso?",o:["Perché è sempre la prima parola della frase","Perché indica sempre chi compie l'azione","Perché senza un verbo non si può costruire nessuna frase","Perché è la parola più lunga della frase"],a:2,e:"Senza un verbo non può essere costruita nessuna frase."},
+ {q:"Che cosa succede quando in una frase il verbo non è scritto?",o:["La frase è sbagliata","Bisogna aggiungere un nome","La frase diventa una domanda","Il verbo è sottinteso e si capisce dal contesto"],a:3,e:"Anche quando non è espresso, la presenza del verbo è sottintesa e si può dedurre dal contesto."},
+ {q:"Come si chiamano le frasi in cui il verbo non è espresso?",o:["Frasi nominali","Frasi verbali","Frasi interrogative","Frasi esclamative"],a:0,e:"Le frasi senza verbo espresso si chiamano frasi nominali."},
+ {q:"Dove si trovano spesso le frasi nominali?",o:["Nei problemi di matematica","Nei titoli di libri e articoli e nelle risposte brevi","Solo nelle poesie","Nelle definizioni del dizionario"],a:1,e:"Le frasi nominali sono molto frequenti nei titoli di libri e articoli e nelle risposte brevi."},
+ {q:"\"Attenti al cane.\" Qual è la frase completa con il verbo?",o:["Il cane è attento.","Abbiamo un cane.","State attenti al cane.","Attenti! Il cane."],a:2,e:"Attenti al cane. = State attenti al cane. Il verbo sottinteso è \"state\"."},
+ {q:"\"Francesco ha studiato.\" In quale tempo si è svolta l'azione?",o:["Presente","Futuro","Si ripete sempre","Passato"],a:3,e:"\"Ha studiato\" indica un'azione che si è svolta: è passato."},
+ {q:"\"Spero che Francesco studi.\" Com'è l'azione?",o:["Possibile","Certa","Già avvenuta","Compiuta da più persone"],a:0,e:"Con \"Spero che Francesco studi\" l'azione è solo possibile; con \"So che Francesco studia\" è certa."},
+ {q:"\"Carla e Francesco studiano.\" Il soggetto è…",o:["Singolare","Plurale","Sottinteso","Assente"],a:1,e:"Il verbo ci dice se a compiere l'azione è un soggetto singolare (Francesco studia) o plurale (Carla e Francesco studiano)."},
+ {q:"\"Studio sempre di pomeriggio.\" L'azione…",o:["Si esaurisce in un periodo preciso","Si prolunga nel tempo","Si ripete","È solo possibile"],a:2,e:"\"Studio sempre di pomeriggio\" indica un'azione che si ripete."},
+ {q:"Grazie a che cosa il verbo riesce a darci tante informazioni?",o:["Alla punteggiatura della frase","Agli articoli che lo accompagnano","Al fatto che sta sempre all'inizio","Alla sua variabilità, superiore a tutte le altre parti del discorso"],a:3,e:"Il verbo trasmette queste informazioni grazie a una variabilità superiore a tutte le altre parti del discorso."},
+ {q:"Con che cosa vengono segnalati tempo, certezza, persona e numero?",o:["Con specifiche desinenze","Con le preposizioni","Con gli aggettivi","Con le lettere maiuscole"],a:0,e:"Il tempo, la certezza o possibilità, la persona e il numero sono segnalati da specifiche desinenze."}
+];
+const L="abcd";let order=[],i=0,score=0,wrong=[];const stage=document.getElementById("stage");
+function shuffle(a){a=[...a];for(let k=a.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a}
+function pts(){document.getElementById("pts").textContent=score+(score===1?" punto":" punti")}
+function hud(){document.getElementById("count").textContent=Math.min(i+1,order.length)+" / "+order.length;document.getElementById("fill").style.width=(i/order.length*100)+"%";pts()}
+function start(){order=QUESTIONS.map(q=>{const idx=shuffle([0,1,2,3]);return{q:q.q,e:q.e,o:idx.map(n=>q.o[n]),a:idx.indexOf(q.a)}});i=0;score=0;wrong=[];show()}
+function show(){hud();const Q=order[i];stage.innerHTML=`<section class="card"><p class="q">${Q.q}</p><div class="opts">${Q.o.map((t,n)=>`<button class="opt" id="opt${n}" data-n="${n}"><b>${L[n]}</b><span>${t}</span></button>`).join("")}</div><div id="after"></div></section>`;stage.querySelectorAll(".opt").forEach(b=>b.addEventListener("click",()=>answer(+b.dataset.n)))}
+function answer(n){const Q=order[i],btns=stage.querySelectorAll(".opt");btns.forEach(b=>b.disabled=true);btns[Q.a].classList.add("ok");const good=n===Q.a;if(good)score++;else{btns[n].classList.add("no");wrong.push(Q)}const last=i===order.length-1;document.getElementById("after").innerHTML=`<div class="fb ${good?"ok":"no"}"><strong>${good?"Giusto!":"Non proprio…"}</strong>${Q.e}</div><div style="display:flex;justify-content:flex-end;margin-top:14px"><button class="btn" id="next">${last?"Vedi il risultato":"Avanti"}</button></div>`;pts();const nx=document.getElementById("next");nx.focus();nx.addEventListener("click",()=>{i++;i<order.length?show():end()})}
+function end(){hud();document.getElementById("fill").style.width="100%";const t=order.length,r=score/t;const msg=r===1?"Perfetto! Sai la pagina alla perfezione.":r>=.8?"Bravissima! Ancora un piccolo ripasso e ci sei.":r>=.5?"Buon lavoro! Rileggi le risposte sbagliate e riprova.":"Rileggi con calma la pagina e riprova: ce la fai!";stage.innerHTML=`<section class="card result"><div class="score">${score}/${t}</div><p class="msg">${msg}</p>${wrong.length?`<div class="review"><span>Da ripassare:</span>${wrong.map(w=>`<div>${w.e}</div>`).join("")}</div>`:""}<button class="btn" id="again">Rifai il quiz</button></section>`;document.getElementById("again").addEventListener("click",start)}
+start();
+</script>
+
+</body></html>

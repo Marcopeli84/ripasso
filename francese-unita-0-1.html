@@ -1,0 +1,229 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body><p style="margin:0;padding:10px 16px;font:16px system-ui"><a href="index.html" style="color:#2f6fd6">← Tutti gli argomenti</a></p>
+<title>Esercizi Francese Unità 0-1</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Lexend:wght@400;500;600&display=swap">
+<style>
+/* Quaderno a quadretti: una scheda alla volta, menu delle sezioni come indice */
+:root{--paper:#f6f8fb;--grid:#dde6f2;--ink:#1d2a3d;--muted:#5b6b82;--accent:#2f6fd6;--card:#fff;--line:#cdd8e8;--ok:#1f8a4c;--ok-soft:#e2f4e9;--no:#c2410c;--no-soft:#fde9de;--warn:#9a6700;--warn-soft:#fff3cf;--hand:"Patrick Hand","Comic Sans MS",cursive;--body:"Lexend",system-ui,sans-serif}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--paper:#141a24;--grid:#1d2533;--ink:#e7edf6;--muted:#9aa8bd;--accent:#7aa8f5;--card:#1a2230;--line:#2c3850;--ok:#5cc98a;--ok-soft:#163324;--no:#f29a6b;--no-soft:#3a2216;--warn:#f0c454;--warn-soft:#3a3016;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#141a24;--grid:#1d2533;--ink:#e7edf6;--muted:#9aa8bd;--accent:#7aa8f5;--card:#1a2230;--line:#2c3850;--ok:#5cc98a;--ok-soft:#163324;--no:#f29a6b;--no-soft:#3a2216;--warn:#f0c454;--warn-soft:#3a3016;color-scheme:dark}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:22px 22px}
+.wrap{max-width:560px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 40px;display:flex;flex-direction:column;gap:18px}
+header{display:flex;flex-direction:column;gap:2px}
+.unit{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--hand);font-weight:400;font-size:34px;line-height:1.1;margin:0;text-wrap:balance}
+.menu{display:flex;flex-direction:column;gap:10px}
+.sec{font:inherit;color:var(--ink);text-align:left;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;cursor:pointer;display:flex;gap:12px;align-items:center}
+.sec:hover{border-color:var(--accent)}
+.sec .n{font-family:var(--hand);font-size:26px;color:var(--accent);min-width:22px}
+.sec .tx{flex:1;min-width:0;display:flex;flex-direction:column}
+.sec .tx b{font-weight:600}
+.sec .tx small{color:var(--muted);font-size:13px}
+.sec .best{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.sec .best.done{color:var(--ok);font-weight:600}
+.top{display:flex;align-items:center;gap:10px}
+.back{font:inherit;font-size:14px;background:none;border:0;color:var(--accent);cursor:pointer;padding:4px 0}
+.progress{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.bar{flex:1;height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:14px}
+.kind{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.q{font-size:19px;font-weight:600;margin:0;text-wrap:balance}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{font:inherit;color:var(--ink);text-align:left;background:var(--paper);border:2px solid var(--line);border-radius:10px;padding:12px 14px;cursor:pointer;display:flex;gap:12px;align-items:flex-start}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt:focus-visible,.btn:focus-visible,.sec:focus-visible,.ac:focus-visible,.back:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.opt b{font-family:var(--hand);font-size:20px;line-height:1.1;color:var(--accent);min-width:16px}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:var(--ok);background:var(--ok-soft)}.opt.ok b{color:var(--ok)}
+.opt.no{border-color:var(--no);background:var(--no-soft)}.opt.no b{color:var(--no)}
+.write{display:flex;flex-direction:column;gap:10px}
+.write input{font:inherit;font-size:20px;color:var(--ink);background:var(--paper);border:2px solid var(--line);border-radius:10px;padding:12px 14px;width:100%;box-sizing:border-box}
+.write input:focus{outline:none;border-color:var(--accent)}
+.write input.ok{border-color:var(--ok);background:var(--ok-soft)}
+.write input.no{border-color:var(--no);background:var(--no-soft)}
+.write input.warn{border-color:var(--warn);background:var(--warn-soft)}
+.accents{display:flex;flex-wrap:wrap;gap:6px}
+.ac{font:inherit;font-size:17px;min-width:38px;padding:6px 0;border-radius:8px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+.fb{border-radius:10px;padding:12px 14px;font-size:15px}
+.fb.ok{background:var(--ok-soft)}.fb.no{background:var(--no-soft)}.fb.warn{background:var(--warn-soft)}
+.fb strong{font-family:var(--hand);font-size:22px;font-weight:400;display:block}
+.fb.ok strong{color:var(--ok)}.fb.no strong{color:var(--no)}.fb.warn strong{color:var(--warn)}
+.fb em{font-style:normal;font-weight:600}
+.row{display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap}
+.btn{font:inherit;font-weight:600;border:0;border-radius:10px;padding:13px 18px;background:var(--accent);color:var(--card);cursor:pointer}
+.btn.ghost{background:none;color:var(--accent);border:2px solid var(--accent)}
+.result{text-align:center;align-items:center}
+.score{font-family:var(--hand);font-size:72px;line-height:1;color:var(--accent);font-variant-numeric:tabular-nums}
+.msg{font-size:18px;margin:0;max-width:40ch}
+.review{width:100%;text-align:left;display:flex;flex-direction:column;gap:8px;font-size:14px}
+.review div{padding:8px 12px;border-radius:8px;background:var(--no-soft)}
+.review span{color:var(--muted)}
+.note{font-size:13px;color:var(--muted)}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
+</style>
+<div class="wrap">
+  <header><span class="unit">Francese · Unità 0 e 1 · pag. 2–16</span><h1 id="title">Esercizi di ripasso</h1></header>
+  <main id="stage"></main>
+</div>
+<script>
+const SECTIONS=[
+ {id:"obj",t:"Gli oggetti di scuola",p:"pag. 2–3 · un/une/des, c'est/ce sont, il y a"},
+ {id:"col",t:"I colori",p:"pag. 5 · les couleurs"},
+ {id:"sal",t:"Salutare",p:"pag. 10 · saluer"},
+ {id:"num",t:"Numeri, mesi e giorni",p:"pag. 12–13"},
+ {id:"age",t:"L'età e la data",p:"pag. 13 · demander et dire l'âge"},
+ {id:"art",t:"Gli articoli determinativi",p:"pag. 14 · le, la, l', les"},
+ {id:"vrb",t:"Être e avoir",p:"pag. 16 · pronomi e verbi"},
+ {id:"fem",t:"Il femminile",p:"pag. 14 · féminin"}
+];
+const MONTHS="(janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre)";
+const Q=[
+ // OGGETTI
+ {s:"obj",t:"c",q:"___ trousse",o:["un","une","des"],a:1,e:"Trousse è femminile: une trousse."},
+ {s:"obj",t:"c",q:"___ ciseaux",o:["un","une","des"],a:2,e:"Ciseaux è plurale: des ciseaux."},
+ {s:"obj",t:"c",q:"___ ordinateur",o:["un","une","des"],a:0,e:"Ordinateur è maschile: un ordinateur."},
+ {s:"obj",t:"c",q:"___ fenêtre",o:["un","une","des"],a:1,e:"Fenêtre è femminile: une fenêtre."},
+ {s:"obj",t:"c",q:"___ feutres",o:["un","une","des"],a:2,e:"Feutres è plurale: des feutres."},
+ {s:"obj",t:"w",q:"Scrivi in francese con l'articolo: un quaderno",a:["un cahier"],e:"Un quaderno = un cahier (c-a-h-i-e-r)."},
+ {s:"obj",t:"w",q:"Scrivi in francese con l'articolo: una sedia",a:["une chaise"],e:"Una sedia = une chaise."},
+ {s:"obj",t:"w",q:"Scrivi in francese con l'articolo: dei libri",a:["des livres"],e:"Dei libri = des livres (plurale con -s)."},
+ {s:"obj",t:"c",q:"Qual è la domanda? → «Ce sont des élèves.»",o:["Qu'est-ce que c'est ?","C'est qui ?"],a:1,e:"Per le persone si chiede «C'est qui ?», anche quando sono più di una."},
+ {s:"obj",t:"c",q:"Qual è la domanda? → «C'est un ordinateur.»",o:["Qu'est-ce que c'est ?","C'est qui ?"],a:0,e:"Per gli oggetti si chiede «Qu'est-ce que c'est ?»."},
+ {s:"obj",t:"c",q:"Qual è la domanda? → «C'est une copine.»",o:["Qu'est-ce que c'est ?","C'est qui ?"],a:1,e:"Una copine è una persona: «C'est qui ?»."},
+ {s:"obj",t:"c",q:"___ des stylos dans la trousse. (Ci sono delle penne nell'astuccio.)",o:["C'est","Ce sont","Il y a"],a:2,e:"«C'è / ci sono» si dice il y a, non c'est."},
+ {s:"obj",t:"c",q:"___ des livres. (Sono dei libri.)",o:["C'est","Ce sont","Il y a"],a:1,e:"Più oggetti: Ce sont des livres."},
+ {s:"obj",t:"w",q:"Traduci: È una gomma.",a:["c'est une gomme"],e:"Un solo oggetto: C'est une gomme."},
+ {s:"obj",t:"w",q:"Traduci: Sono dei pastelli.",a:["ce sont des crayons"],e:"Più oggetti: Ce sont des crayons."},
+ // COLORI
+ {s:"col",t:"w",q:"Scrivi in francese: rosso",a:["rouge"],e:"Rosso = rouge."},
+ {s:"col",t:"w",q:"Scrivi in francese: giallo",a:["jaune"],e:"Giallo = jaune."},
+ {s:"col",t:"w",q:"Scrivi in francese: verde",a:["vert"],e:"Verde = vert."},
+ {s:"col",t:"w",q:"Scrivi in francese: nero",a:["noir"],e:"Nero = noir."},
+ {s:"col",t:"w",q:"Scrivi in francese: bianco",a:["blanc"],e:"Bianco = blanc."},
+ {s:"col",t:"w",q:"Scrivi in francese: grigio",a:["gris"],e:"Grigio = gris."},
+ {s:"col",t:"w",q:"Scrivi in francese: marrone",a:["marron"],e:"Marrone = marron."},
+ {s:"col",t:"w",q:"Scrivi in francese: viola",a:["violet"],e:"Viola = violet."},
+ {s:"col",t:"c",q:"Di che colore è la maglia del Tour de France?",o:["jaune","vert","rose","orange"],a:0,e:"Il maillot del Tour è jaune."},
+ {s:"col",t:"c",q:"I colori della bandiera francese sono…",o:["bleu, blanc et rouge","vert, blanc et rouge","bleu, jaune et rouge","noir, blanc et bleu"],a:0,e:"Le drapeau français: bleu, blanc et rouge."},
+ // SALUTARE
+ {s:"sal",t:"c",q:"Arrivi a scuola e incontri la prof. Cosa dici?",o:["Salut !","Bonjour, Madame.","Coucou !","Tchao !"],a:1,e:"Con la prof si usa Bonjour, Madame. Salut e coucou solo con gli amici."},
+ {s:"sal",t:"c",q:"È sera e arrivi a casa di un signore. Cosa dici?",o:["Bonsoir, Monsieur.","Bonne nuit !","À demain !","Coucou !"],a:0,e:"La sera, arrivando, si dice Bonsoir."},
+ {s:"sal",t:"c",q:"Vai a dormire. Cosa dici alla mamma?",o:["Bonsoir, maman !","Bonne nuit, maman !","Bonne journée !","Salut, maman !"],a:1,e:"Prima di dormire: Bonne nuit !"},
+ {s:"sal",t:"c",q:"Quale saluto usi SOLO con gli amici?",o:["Au revoir","Bonjour","Tchao","Bonne soirée"],a:2,e:"Salut, coucou, tchao e à plus si usano solo con gli amici."},
+ {s:"sal",t:"w",q:"Completa: «À ___, Manon !» (A più tardi)",a:["plus tard","plus"],e:"A più tardi = À plus tard ! (con gli amici anche À plus !)."},
+ {s:"sal",t:"w",q:"Completa: «Au ___, Philippe.» (Arrivederci)",a:["revoir"],e:"Arrivederci = Au revoir."},
+ {s:"sal",t:"w",q:"Completa: «Bonne ___, mamie !» (Buonanotte)",a:["nuit"],e:"Buonanotte = Bonne nuit."},
+ {s:"sal",t:"w",q:"Completa: «À ___ !» (A domani)",a:["demain"],e:"A domani = À demain !"},
+ {s:"sal",t:"w",q:"Completa: «Bonne ___ !» (Buona giornata)",a:["journée"],e:"Buona giornata = Bonne journée !"},
+ // NUMERI MESI GIORNI
+ {s:"num",t:"w",q:"Scrivi in lettere: 12",a:["douze"],e:"12 = douze."},
+ {s:"num",t:"w",q:"Scrivi in lettere: 15",a:["quinze"],e:"15 = quinze."},
+ {s:"num",t:"w",q:"Scrivi in lettere: 16",a:["seize"],e:"16 = seize."},
+ {s:"num",t:"w",q:"Scrivi in lettere: 17",a:["dix-sept"],e:"17 = dix-sept (dieci-sette, con il trattino)."},
+ {s:"num",t:"w",q:"Scrivi in lettere: 21",a:["vingt et un"],e:"21 = vingt et un (senza trattini)."},
+ {s:"num",t:"w",q:"Scrivi in lettere: 28",a:["vingt-huit"],e:"28 = vingt-huit."},
+ {s:"num",t:"w",q:"Scrivi in lettere: 31",a:["trente et un"],e:"31 = trente et un."},
+ {s:"num",t:"w",q:"Che mese viene dopo juillet?",a:["août"],e:"Dopo juillet (luglio) viene août (agosto)."},
+ {s:"num",t:"w",q:"Come si dice febbraio?",a:["février"],e:"Febbraio = février."},
+ {s:"num",t:"w",q:"Scrivi la data di Capodanno",a:["le premier janvier","le 1er janvier","premier janvier","1er janvier","le 1 janvier","1 janvier"],e:"Capodanno è il 1° gennaio: le premier janvier. Il 31 dicembre è San Silvestro."},
+ {s:"num",t:"w",q:"Scrivi la data di Halloween",a:["le 31 octobre","31 octobre","le trente et un octobre"],e:"Halloween = le 31 octobre."},
+ {s:"num",t:"w",q:"Scrivi la data di Ferragosto",a:["le 15 août","15 août","le quinze août"],e:"Ferragosto = le 15 août."},
+ {s:"num",t:"w",q:"Come si dice mercoledì?",a:["mercredi"],e:"Mercoledì = mercredi."},
+ {s:"num",t:"w",q:"Come si dice venerdì?",a:["vendredi"],e:"Venerdì = vendredi."},
+ {s:"num",t:"w",q:"Che giorno viene prima di dimanche?",a:["samedi"],e:"Prima di dimanche (domenica) viene samedi (sabato)."},
+ // ETÀ E DATA
+ {s:"age",t:"c",q:"Qual è la domanda? → «J'ai 11 ans, et toi ?»",o:["Tu as quel âge ?","Tu es né quand ?","C'est quel jour aujourd'hui ?","C'est qui ?"],a:0,e:"Per l'età: Tu as quel âge ?"},
+ {s:"age",t:"c",q:"Qual è la domanda? → «Je suis née le 15 avril.»",o:["Tu as quel âge ?","Tu es née quand ?","Nous sommes quel jour ?","C'est qui ?"],a:1,e:"Quando sei nata? = Tu es née quand ?"},
+ {s:"age",t:"c",q:"Come si dice «Lei ha 17 anni»?",o:["Elle est 17 ans.","Elle a 17 ans.","Elle a 17 années.","Elle 17 ans."],a:1,e:"L'età si dice con avoir: Elle a 17 ans."},
+ {s:"age",t:"c",q:"Come si scrive «il 1° settembre»?",o:["le un septembre","le premier septembre","le première septembre","le primo septembre"],a:1,e:"Il primo del mese si dice le premier (1er)."},
+ {s:"age",t:"w",q:"Rispondi: Tu as quel âge ?",re:"^j'ai .+ ans$",a:["J'ai onze ans."],e:"Si risponde J'ai … ans, per esempio J'ai onze ans."},
+ {s:"age",t:"w",q:"Rispondi: C'est quand ton anniversaire ?",re:"^(c'est )?le .+ "+MONTHS+"$",a:["C'est le 22 novembre."],e:"Si risponde (C'est) le + giorno + mese, per esempio C'est le 22 novembre."},
+ {s:"age",t:"w",q:"Traduci: Noémie ha 10 anni.",a:["noémie a dix ans","noémie a 10 ans","elle a dix ans","elle a 10 ans"],e:"Noémie a dix ans. (avoir, non être)"},
+ {s:"age",t:"w",q:"Traduci: Mathis è nato il 30 giugno.",a:["mathis est né le 30 juin","mathis est né le trente juin","il est né le 30 juin","il est né le trente juin"],e:"Mathis est né le 30 juin."},
+ // ARTICOLI DETERMINATIVI
+ {s:"art",t:"c",q:"___ bureau",o:["le","la","l'","les"],a:0,e:"Bureau è maschile: le bureau."},
+ {s:"art",t:"c",q:"___ gomme",o:["le","la","l'","les"],a:1,e:"Gomme è femminile: la gomme."},
+ {s:"art",t:"c",q:"___ agenda",o:["le","la","l'","les"],a:2,e:"Inizia per vocale: l'agenda."},
+ {s:"art",t:"c",q:"___ exercices",o:["le","la","l'","les"],a:3,e:"Plurale: les exercices."},
+ {s:"art",t:"c",q:"___ hiver",o:["le","la","l'","les"],a:2,e:"Inizia per h muta: l'hiver."},
+ {s:"art",t:"c",q:"___ chaise",o:["le","la","l'","les"],a:1,e:"Chaise è femminile: la chaise."},
+ {s:"art",t:"c",q:"___ collège",o:["le","la","l'","les"],a:0,e:"Collège è maschile: le collège."},
+ {s:"art",t:"c",q:"___ ans",o:["le","la","l'","les"],a:3,e:"Ans è plurale: les ans."},
+ {s:"art",t:"w",q:"Scrivi in francese con l'articolo: l'alfabeto",a:["l'alphabet"],e:"Si scrive l'alphabet, con ph come in inglese."},
+ {s:"art",t:"w",q:"Scrivi in francese con l'articolo: la danza",a:["la danse"],e:"La danza = la danse (con la -e finale)."},
+ {s:"art",t:"w",q:"Scrivi in francese con l'articolo: i nomi (prénoms)",a:["les prénoms"],e:"Plurale: les prénoms."},
+ // ÊTRE / AVOIR
+ {s:"vrb",t:"c",q:"___ suis",o:["je","tu","il","ils"],a:0,e:"Je suis = io sono."},
+ {s:"vrb",t:"c",q:"___ avons",o:["vous","nous","ils","je"],a:1,e:"Nous avons = noi abbiamo."},
+ {s:"vrb",t:"c",q:"___ êtes",o:["nous","ils","vous","tu"],a:2,e:"Vous êtes = voi siete."},
+ {s:"vrb",t:"c",q:"«Ils ont» vuol dire…",o:["loro sono","loro hanno","noi abbiamo","voi avete"],a:1,e:"Ils ont = loro hanno (avoir). Ils sont = loro sono (être)."},
+ {s:"vrb",t:"w",q:"Être: Tu ___ en classe.",a:["es"],e:"Tu es."},
+ {s:"vrb",t:"w",q:"Être: Nous ___ au collège.",a:["sommes"],e:"Nous sommes."},
+ {s:"vrb",t:"w",q:"Être: Elles ___ contentes.",a:["sont"],e:"Elles sont."},
+ {s:"vrb",t:"w",q:"Être: Vous ___ gentils.",a:["êtes"],e:"Vous êtes (con l'accento circonflesso ê)."},
+ {s:"vrb",t:"w",q:"Avoir: J'___ un sac orange.",a:["ai"],e:"J'ai."},
+ {s:"vrb",t:"w",q:"Avoir: Alice ___ 11 ans.",a:["a"],e:"Il / Elle a."},
+ {s:"vrb",t:"w",q:"Avoir: Vous ___ un prof sévère.",a:["avez"],e:"Vous avez."},
+ {s:"vrb",t:"w",q:"Avoir: Tu ___ une jolie trousse verte.",a:["as"],e:"Tu as."},
+ {s:"vrb",t:"w",q:"Avoir: Ils ___ cours de français le lundi.",a:["ont"],e:"Ils ont."},
+ {s:"vrb",t:"w",q:"Scrivi il pronome: ___ es en 6e au collège.",a:["tu"],e:"Es va con tu."},
+ {s:"vrb",t:"w",q:"Scrivi il pronome: ___ avons cours de français.",a:["nous"],e:"Avons va con nous."},
+ {s:"vrb",t:"w",q:"Scrivi il pronome: ___ ai un copain sympathique.",a:["j'"],e:"Davanti a vocale je diventa j': j'ai."},
+ // FEMMINILE
+ {s:"fem",t:"w",q:"Femminile di: grand",a:["grande"],e:"Si aggiunge -e: grande."},
+ {s:"fem",t:"w",q:"Femminile di: petit",a:["petite"],e:"Si aggiunge -e: petite."},
+ {s:"fem",t:"w",q:"Femminile di: intelligent",a:["intelligente"],e:"Si aggiunge -e: intelligente."},
+ {s:"fem",t:"w",q:"Femminile di: gris",a:["grise"],e:"Si aggiunge -e: grise."},
+ {s:"fem",t:"w",q:"Femminile di: un ami",a:["une amie"],e:"Une amie: cambia anche l'articolo."},
+ {s:"fem",t:"w",q:"Femminile di: un copain",a:["une copine"],e:"Eccezione: copain → copine."},
+ {s:"fem",t:"w",q:"Femminile di: sympathique",a:["sympathique"],e:"Finisce già in -e: non cambia."},
+ {s:"fem",t:"w",q:"Femminile di: un élève",a:["une élève"],e:"Élève finisce in -e: cambia solo l'articolo, une élève."}
+];
+const L="abcd",ACC=["é","è","ê","à","â","ç","û","ù","ô","î","ë","'","-"];
+const stage=document.getElementById("stage"),title=document.getElementById("title");
+let best={};try{best=JSON.parse(localStorage.getItem("fr_u01_best")||"{}")}catch(e){}
+function saveBest(){try{localStorage.setItem("fr_u01_best",JSON.stringify(best))}catch(e){}}
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const norm=s=>s.toLowerCase().replace(/[’`´]/g,"'").replace(/\s+/g," ").replace(/\s*([?!.,;:])\s*/g,"$1").replace(/[.!?,;:]+$/,"").replace(/'\s+/g,"'").trim();
+const loose=s=>norm(s).normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/-/g," ").replace(/\s+/g," ");
+function shuffle(a){a=[...a];for(let k=a.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a}
+let cur=null,order=[],i=0,score=0,wrong=[];
+function home(){title.textContent="Esercizi di ripasso";cur=null;
+ stage.innerHTML=`<div class="menu">${SECTIONS.map((s,k)=>{const n=Q.filter(q=>q.s===s.id).length,b=best[s.id];return `<button class="sec" data-id="${s.id}"><span class="n">${k+1}</span><span class="tx"><b>${esc(s.t)}</b><small>${esc(s.p)} · ${n} esercizi</small></span><span class="best${b===n?" done":""}">${b!=null?b+"/"+n:""}</span></button>`}).join("")}<button class="sec" data-id="all"><span class="n">★</span><span class="tx"><b>Tutto mescolato</b><small>20 esercizi a caso da tutte le pagine</small></span><span class="best">${best.all!=null?best.all+"/20":""}</span></button></div><p class="note">Negli esercizi da scrivere puoi usare i tasti degli accenti sotto la casella.</p>`;
+ stage.querySelectorAll(".sec").forEach(b=>b.addEventListener("click",()=>start(b.dataset.id)));window.scrollTo(0,0)}
+function start(id){cur=id;const list=id==="all"?shuffle(Q).slice(0,20):Q.filter(q=>q.s===id);
+ order=list.map(q=>{if(q.t!=="c")return q;const idx=shuffle(q.o.map((_,n)=>n));return{...q,o:idx.map(n=>q.o[n]),a:idx.indexOf(q.a)}});
+ i=0;score=0;wrong=[];title.textContent=id==="all"?"Tutto mescolato":SECTIONS.find(s=>s.id===id).t;show()}
+function hud(){return `<div class="top"><button class="back" id="back">← Indice</button><div class="progress" style="flex:1"><span>${Math.min(i+1,order.length)} / ${order.length}</span><div class="bar"><i style="width:${i/order.length*100}%"></i></div><span>${score} ${score===1?"punto":"punti"}</span></div></div>`}
+function bindBack(){document.getElementById("back").addEventListener("click",home)}
+function show(){const q=order[i];
+ const body=q.t==="c"?`<div class="opts">${q.o.map((t,n)=>`<button class="opt" data-n="${n}"><b>${L[n]}</b><span>${esc(t)}</span></button>`).join("")}</div>`
+ :`<form class="write" id="wf" autocomplete="off"><input id="ans" type="text" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Scrivi qui…"><div class="accents">${ACC.map(c=>`<button type="button" class="ac" data-c="${c}">${c}</button>`).join("")}</div><div class="row"><button class="btn" type="submit">Controlla</button></div></form>`;
+ stage.innerHTML=hud()+`<section class="card"><span class="kind">${q.t==="c"?"Scegli la risposta":"Scrivi la risposta"}</span><p class="q">${esc(q.q)}</p>${body}<div id="after"></div></section>`;bindBack();
+ if(q.t==="c")stage.querySelectorAll(".opt").forEach(b=>b.addEventListener("click",()=>pick(+b.dataset.n)));
+ else{const inp=document.getElementById("ans");
+  stage.querySelectorAll(".ac").forEach(b=>b.addEventListener("click",()=>{const s=inp.selectionStart??inp.value.length,e=inp.selectionEnd??s;inp.value=inp.value.slice(0,s)+b.dataset.c+inp.value.slice(e);inp.focus();inp.setSelectionRange(s+1,s+1)}));
+  document.getElementById("wf").addEventListener("submit",ev=>{ev.preventDefault();if(inp.value.trim())check(inp.value)})}}
+function pick(n){const q=order[i],btns=stage.querySelectorAll(".opt");btns.forEach(b=>b.disabled=true);btns[q.a].classList.add("ok");const good=n===q.a;if(good)score++;else{btns[n].classList.add("no");wrong.push(q)}after(good?"ok":"no",q.e)}
+function check(v){const q=order[i],inp=document.getElementById("ans");let st="no";
+ if(q.re){if(new RegExp(q.re).test(loose(v)))st="ok"}
+ else if(q.a.some(a=>norm(a)===norm(v)))st="ok";
+ else if(q.a.some(a=>loose(a)===loose(v)))st="warn";
+ inp.disabled=true;inp.classList.add(st);stage.querySelectorAll(".ac,#wf .btn").forEach(b=>b.disabled=true);
+ if(st!=="no")score++;else wrong.push(q);
+ const right=`Risposta giusta: <em>${esc(q.a[0])}</em>`;
+ const txt=st==="ok"?(q.re?"Ottima risposta. "+esc(q.e):esc(q.e)):st==="warn"?`Giusto, ma attenzione agli accenti o ai trattini: si scrive <em>${esc(q.a[0])}</em>.`:right+"<br>"+esc(q.e);
+ after(st,txt,true)}
+function after(st,txt,html){const last=i===order.length-1;const head=st==="ok"?"Giusto!":st==="warn"?"Quasi!":"Non proprio…";
+ document.getElementById("after").innerHTML=`<div class="fb ${st}"><strong>${head}</strong>${html?txt:esc(txt)}</div><div class="row" style="margin-top:14px"><button class="btn" id="next">${last?"Vedi il risultato":"Avanti"}</button></div>`;
+ stage.querySelector(".progress span:last-child").textContent=score+(score===1?" punto":" punti");
+ const nx=document.getElementById("next");nx.focus();nx.addEventListener("click",()=>{i++;i<order.length?show():end()})}
+function end(){const t=order.length,r=score/t;if(best[cur]==null||score>best[cur]){best[cur]=score;saveBest()}
+ const msg=r===1?"Parfait ! Tutto giusto.":r>=.8?"Bravissima! Ancora un piccolo ripasso e ci sei.":r>=.5?"Buon lavoro! Rileggi gli errori e riprova.":"Rileggi con calma le pagine e riprova: ce la fai!";
+ i=t;stage.innerHTML=hud()+`<section class="card result"><div class="score">${score}/${t}</div><p class="msg">${msg}</p>${wrong.length?`<div class="review"><span>Da ripassare:</span>${wrong.map(w=>`<div>${esc(w.q)} → <b>${esc(w.t==="c"?w.o[w.a]:w.a[0])}</b></div>`).join("")}</div>`:""}<div class="row" style="justify-content:center"><button class="btn ghost" id="menu">Indice</button><button class="btn" id="again">Rifai</button></div></section>`;
+ bindBack();document.getElementById("menu").addEventListener("click",home);document.getElementById("again").addEventListener("click",()=>start(cur));window.scrollTo(0,0)}
+home();
+</script>
+
+</body></html>

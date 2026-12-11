@@ -1,0 +1,78 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body><p style="margin:0;padding:10px 16px;font:16px system-ui"><a href="index.html" style="color:#2f6fd6">← Tutti gli argomenti</a></p>
+<title>Quiz L'Essentiel pag. 32</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Lexend:wght@400;500;600&display=swap">
+<style>
+:root{--paper:#f6f8fb;--grid:#dde6f2;--ink:#1d2a3d;--muted:#5b6b82;--accent:#2f6fd6;--card:#fff;--line:#cdd8e8;--ok:#1f8a4c;--ok-soft:#e2f4e9;--no:#c2410c;--no-soft:#fde9de;--hand:"Patrick Hand","Comic Sans MS",cursive;--body:"Lexend",system-ui,sans-serif}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--paper:#141a24;--grid:#1d2533;--ink:#e7edf6;--muted:#9aa8bd;--accent:#7aa8f5;--card:#1a2230;--line:#2c3850;--ok:#5cc98a;--ok-soft:#163324;--no:#f29a6b;--no-soft:#3a2216;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#141a24;--grid:#1d2533;--ink:#e7edf6;--muted:#9aa8bd;--accent:#7aa8f5;--card:#1a2230;--line:#2c3850;--ok:#5cc98a;--ok-soft:#163324;--no:#f29a6b;--no-soft:#3a2216;color-scheme:dark}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:22px 22px}
+.wrap{max-width:560px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 40px;display:flex;flex-direction:column;gap:18px}
+header{display:flex;flex-direction:column;gap:2px}
+.unit{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--hand);font-weight:400;font-size:34px;line-height:1.1;margin:0;text-wrap:balance}
+.progress{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.bar{flex:1;height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:14px}
+.sec{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.q{font-size:19px;font-weight:600;margin:0;text-wrap:balance}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{font:inherit;color:var(--ink);text-align:left;background:var(--paper);border:2px solid var(--line);border-radius:10px;padding:12px 14px;cursor:pointer;display:flex;gap:12px;align-items:flex-start}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.opt b{font-family:var(--hand);font-size:20px;line-height:1.1;color:var(--accent);min-width:16px}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:var(--ok);background:var(--ok-soft)}.opt.ok b{color:var(--ok)}
+.opt.no{border-color:var(--no);background:var(--no-soft)}.opt.no b{color:var(--no)}
+.fb{border-radius:10px;padding:12px 14px;font-size:15px}
+.fb.ok{background:var(--ok-soft)}.fb.no{background:var(--no-soft)}
+.fb strong{font-family:var(--hand);font-size:22px;font-weight:400;display:block}
+.fb.ok strong{color:var(--ok)}.fb.no strong{color:var(--no)}
+.btn{font:inherit;font-weight:600;border:0;border-radius:10px;padding:13px 18px;background:var(--accent);color:var(--card);cursor:pointer}
+.result{text-align:center;align-items:center}
+.score{font-family:var(--hand);font-size:72px;line-height:1;color:var(--accent);font-variant-numeric:tabular-nums}
+.msg{font-size:18px;margin:0;max-width:40ch}
+.review{width:100%;text-align:left;display:flex;flex-direction:column;gap:8px;font-size:14px}
+.review div{padding:8px 12px;border-radius:8px;background:var(--no-soft)}
+.review span{color:var(--muted)}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
+</style>
+<div class="wrap">
+  <header><span class="unit">Francese · L'Essentiel · pag. 32</span><h1>Salutare, oggetti, giorni, articoli e femminile</h1></header>
+  <div class="progress"><span id="count"></span><div class="bar"><i id="fill"></i></div><span id="pts"></span></div>
+  <main id="stage"></main>
+</div>
+<script>
+const QUESTIONS=[
+ {s:"Lexique et communication",q:"Ti chiedono: «Comment tu t'appelles ?» Cosa rispondi?",o:["J'ai 11 ans.","Je m'appelle Léa.","C'est le prof de français.","À demain !"],a:1,e:"«Comment tu t'appelles ?» chiede il nome: si risponde «Je m'appelle…»."},
+ {s:"Lexique et communication",q:"Ti chiedono: «Tu as quel âge ?» Qual è la risposta giusta?",o:["Je suis 12 ans.","C'est 12 ans.","J'ai 12 ans.","Je m'appelle 12 ans."],a:2,e:"In francese l'età si dice con il verbo avoir: «J'ai 12 ans»."},
+ {s:"Lexique et communication",q:"Ti chiedono: «C'est qui ?» Cosa rispondi?",o:["C'est un stylo.","J'ai 11 ans.","Ce sont des cahiers.","C'est Marie, ma camarade."],a:3,e:"«C'est qui ?» chiede chi è una persona: «C'est Marie»."},
+ {s:"Lexique et communication",q:"La prof dice: «Au revoir ! Bonne journée !» Come rispondi?",o:["Au revoir, Madame !","Bonjour, Madame !","Salut, ça va ?","Je m'appelle Tom."],a:0,e:"A un saluto di congedo si risponde con un altro congedo: «Au revoir, Madame !»."},
+ {s:"C'est / Ce sont",q:"Una gomma rossa. Qual è la frase giusta?",o:["Ce sont une gomme rouge.","C'est une gomme rouge.","C'est un gomme rouge.","C'est une rouge gomme."],a:1,e:"Un solo oggetto vuole «C'est»; gomme è femminile (une); il colore va dopo il nome."},
+ {s:"C'est / Ce sont",q:"Dei quaderni verdi. Qual è la frase giusta?",o:["C'est des cahiers verts.","Ce sont les cahier vert.","Ce sont des cahiers verts.","Ce sont des verts cahiers."],a:2,e:"Più oggetti vogliono «Ce sont» + des; nome e colore prendono la -s del plurale."},
+ {s:"C'est / Ce sont",q:"Dei pastelli colorati (come nell'esercizio 2). Qual è la frase giusta?",o:["Ce sont des crayons de couleur.","Ce sont le crayon de couleur.","C'est des crayons de couleur.","Ce sont les crayon couleur."],a:0,e:"Plurale: «Ce sont des crayons de couleur». Attenzione: colore si dice couleur, non colour (quello è inglese)."},
+ {s:"Jours et mois",q:"Quale di questi è un giorno della settimana?",o:["mars","mai","août","mercredi"],a:3,e:"Mercredi è mercoledì; mars, mai e août sono mesi."},
+ {s:"Jours et mois",q:"Come si scrive «domenica» in francese?",o:["dimanche","dimenche","dimanch","domanche"],a:0,e:"Domenica si scrive dimanche, come nella griglia della pagina."},
+ {s:"Jours et mois",q:"Quale mese viene subito dopo juin?",o:["avril","juillet","janvier","septembre"],a:1,e:"Giugno = juin, luglio = juillet. Attenzione a non confonderli!"},
+ {s:"Articles définis",q:"Completa: ___ école",o:["le","la","l'","les"],a:2,e:"Davanti a vocale le e la diventano l': l'école, come l'agenda."},
+ {s:"Articles définis",q:"Completa: ___ cahiers",o:["le","les","la","l'"],a:1,e:"Al plurale l'articolo determinativo è sempre les: les cahiers, les crayons."},
+ {s:"Articles indéfinis",q:"Completa: ___ filles",o:["une","un","des","le"],a:2,e:"Filles è plurale: l'indeterminativo plurale è des (des filles, des camarades). Une va solo al singolare: une fille."},
+ {s:"Articles indéfinis",q:"Completa: ___ garçon",o:["un","une","des","les"],a:0,e:"Garçon è maschile singolare: un garçon."},
+ {s:"Féminin",q:"Trasforma al femminile: petit",o:["petit","petitte","petites","petite"],a:3,e:"Di solito il femminile si fa aggiungendo -e: petit → petite."},
+ {s:"Féminin",q:"Trasforma al femminile: gris",o:["grise","grisse","gris","grisée"],a:0,e:"Si aggiunge -e: gris → grise."},
+ {s:"Féminin",q:"Trasforma al femminile: intelligent",o:["intelligent","intelligente","intelligentte","intelligents"],a:1,e:"Si aggiunge -e: intelligent → intelligente."},
+ {s:"Féminin",q:"Trasforma al femminile: camarade",o:["camaradee","camaradesse","camarade","camaradette"],a:2,e:"Le parole che finiscono già in -e non cambiano: camarade, calme."}
+];
+const L="abcd";let order=[],i=0,score=0,wrong=[];const stage=document.getElementById("stage");
+function shuffle(a){a=[...a];for(let k=a.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a}
+function pts(){document.getElementById("pts").textContent=score+(score===1?" punto":" punti")}
+function hud(){document.getElementById("count").textContent=Math.min(i+1,order.length)+" / "+order.length;document.getElementById("fill").style.width=(i/order.length*100)+"%";pts()}
+function start(){order=QUESTIONS.map(q=>{const idx=shuffle([0,1,2,3]);return{s:q.s,q:q.q,e:q.e,o:idx.map(n=>q.o[n]),a:idx.indexOf(q.a)}});i=0;score=0;wrong=[];show()}
+function show(){hud();const Q=order[i];stage.innerHTML=`<section class="card"><span class="sec">${Q.s}</span><p class="q">${Q.q}</p><div class="opts">${Q.o.map((t,n)=>`<button class="opt" id="opt${n}" data-n="${n}"><b>${L[n]}</b><span>${t}</span></button>`).join("")}</div><div id="after"></div></section>`;stage.querySelectorAll(".opt").forEach(b=>b.addEventListener("click",()=>answer(+b.dataset.n)))}
+function answer(n){const Q=order[i],btns=stage.querySelectorAll(".opt");btns.forEach(b=>b.disabled=true);btns[Q.a].classList.add("ok");const good=n===Q.a;if(good)score++;else{btns[n].classList.add("no");wrong.push(Q)}const last=i===order.length-1;document.getElementById("after").innerHTML=`<div class="fb ${good?"ok":"no"}"><strong>${good?"Giusto!":"Non proprio…"}</strong>${Q.e}</div><div style="display:flex;justify-content:flex-end;margin-top:14px"><button class="btn" id="next">${last?"Vedi il risultato":"Avanti"}</button></div>`;pts();const nx=document.getElementById("next");nx.focus();nx.addEventListener("click",()=>{i++;i<order.length?show():end()})}
+function end(){hud();document.getElementById("fill").style.width="100%";const t=order.length,r=score/t;const msg=r===1?"Parfait ! Sai la pagina alla perfezione.":r>=.8?"Bravissima! Ancora un piccolo ripasso e ci sei.":r>=.5?"Buon lavoro! Rileggi le risposte sbagliate e riprova.":"Rileggi con calma la pagina e riprova: ce la fai!";stage.innerHTML=`<section class="card result"><div class="score">${score}/${t}</div><p class="msg">${msg}</p>${wrong.length?`<div class="review"><span>Da ripassare:</span>${wrong.map(w=>`<div>${w.e}</div>`).join("")}</div>`:""}<button class="btn" id="again">Rifai il quiz</button></section>`;document.getElementById("again").addEventListener("click",start)}
+start();
+</script>
+
+</body></html>

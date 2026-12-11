@@ -1,3 +1,91 @@
 [
-  {"per": "2026-12-15", "materia": "Italiano", "argomento": "Grammatica", "titolo": "I verbi", "descrizione": "Domande, esempi ed esercizi", "file": "verbi.html"}
+ {
+  "per": "2026-12-15",
+  "materia": "Italiano",
+  "argomento": "Grammatica",
+  "titolo": "I verbi",
+  "descrizione": "Domande, esempi ed esercizi",
+  "file": "verbi.html"
+ },
+ {
+  "per": "2026-12-09",
+  "creato": true,
+  "materia": "Scienze",
+  "argomento": "I viventi",
+  "titolo": "I viventi e la cellula",
+  "descrizione": "Quiz",
+  "file": "viventi-cellula.html"
+ },
+ {
+  "per": "2026-12-07",
+  "creato": true,
+  "materia": "Storia",
+  "argomento": "Medioevo",
+  "titolo": "L'economia curtense",
+  "descrizione": "Quiz",
+  "file": "economia-curtense.html"
+ },
+ {
+  "per": "2026-12-05",
+  "creato": true,
+  "materia": "Geografia",
+  "argomento": "Ambiente fisico",
+  "titolo": "Le forze esogene",
+  "descrizione": "Quiz",
+  "file": "forze-esogene.html"
+ },
+ {
+  "per": "2026-12-05",
+  "creato": true,
+  "materia": "Geografia",
+  "argomento": "Regioni italiane",
+  "titolo": "Lombardia",
+  "descrizione": "Quiz",
+  "file": "lombardia.html"
+ },
+ {
+  "per": "2026-11-12",
+  "creato": true,
+  "materia": "Francese",
+  "argomento": "Unità 0-1",
+  "titolo": "Francese: unità 0-1",
+  "descrizione": "Esercizi",
+  "file": "francese-unita-0-1.html"
+ },
+ {
+  "per": "2026-11-12",
+  "creato": true,
+  "materia": "Francese",
+  "argomento": "Unità 0-1",
+  "titolo": "Francese: saluti, articoli, giorni e mesi",
+  "descrizione": "Quiz",
+  "file": "francese-pag32.html"
+ },
+ {
+  "per": "2026-11-04",
+  "creato": true,
+  "materia": "Italiano",
+  "argomento": "Grammatica",
+  "titolo": "Coniugazioni regolari",
+  "descrizione": "Esercizi",
+  "file": "coniugazioni-regolari.html"
+ },
+ {
+  "per": "2026-10-06",
+  "creato": true,
+  "materia": "Italiano",
+  "argomento": "Grammatica",
+  "titolo": "Che cos'è il verbo",
+  "descrizione": "Quiz",
+  "file": "che-cos-e-il-verbo.html"
+ },
+ {
+  "per": "2026-10-04",
+  "creato": true,
+  "materia": "Scienze",
+  "argomento": "Metodo scientifico",
+  "titolo": "Il metodo scientifico",
+  "descrizione": "Quiz",
+  "file": "metodo-scientifico.html"
+ }
 ]

@@ -1,0 +1,133 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body><p style="margin:0;padding:10px 16px;font:16px system-ui"><a href="index.html" style="color:#2f6fd6">← Tutti gli argomenti</a></p>
+<title>Esercizi Coniugazioni Regolari</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Lexend:wght@400;500;600&display=swap">
+<style>
+/* Layout: una pagina di quaderno; ogni esercizio come sul libro, con la riga da riempire */
+:root{--paper:#f6f8fb;--grid:#dde6f2;--ink:#1d2a3d;--muted:#5b6b82;--accent:#2f6fd6;--on-accent:#fff;--card:#fff;--line:#cdd8e8;--ok:#1f8a4c;--ok-soft:#e2f4e9;--no:#c2410c;--no-soft:#fde9de;--mid:#94660a;--mid-soft:#fbf1d6;--hand:"Patrick Hand","Comic Sans MS",cursive;--body:"Lexend",system-ui,sans-serif}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--paper:#141a24;--grid:#1d2533;--ink:#e7edf6;--muted:#9aa8bd;--accent:#7aa8f5;--on-accent:#10161f;--card:#1a2230;--line:#2c3850;--ok:#5cc98a;--ok-soft:#163324;--no:#f29a6b;--no-soft:#3a2216;--mid:#e6bd5c;--mid-soft:#352a12;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#141a24;--grid:#1d2533;--ink:#e7edf6;--muted:#9aa8bd;--accent:#7aa8f5;--on-accent:#10161f;--card:#1a2230;--line:#2c3850;--ok:#5cc98a;--ok-soft:#163324;--no:#f29a6b;--no-soft:#3a2216;--mid:#e6bd5c;--mid-soft:#352a12;color-scheme:dark}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.45;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:22px 22px}
+.wrap{max-width:620px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 48px;display:flex;flex-direction:column;gap:18px}
+header{display:flex;flex-direction:column;gap:4px}
+.unit{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--hand);font-weight:400;font-size:36px;line-height:1.1;margin:0;text-wrap:balance}
+.intro{margin:4px 0 0;font-size:14px;color:var(--muted)}
+.total{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.bar{flex:1;height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.ex{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:14px}
+.ex h2{font-size:17px;font-weight:600;margin:0;text-wrap:balance}
+.ex .num{font-family:var(--hand);font-weight:400;font-size:24px;color:var(--accent);margin-right:6px}
+.hint{margin:0;font-size:14px;color:var(--muted)}
+ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}
+.ask{font-size:14px;display:block;min-width:0}
+.ask b{font-weight:600;font-size:16px}
+input{display:block;width:100%;box-sizing:border-box;margin-top:2px;background:transparent;border:0;border-bottom:2px dotted var(--muted);border-radius:0;color:var(--ink);font-family:var(--hand);font-size:24px;line-height:1.2;padding:2px 2px}
+input:focus{outline:none;border-bottom:2px solid var(--accent)}
+input[readonly]{border-bottom-style:solid}
+li.ok input{border-color:var(--ok);color:var(--ok)}
+li.no input{border-color:var(--no);color:var(--no)}
+li.mid input{border-color:var(--mid);color:var(--mid)}
+.fb{margin-top:6px;border-radius:8px;padding:7px 10px;font-size:14px}
+li.no .fb{background:var(--no-soft)}
+li.mid .fb{background:var(--mid-soft)}
+.fb strong{font-weight:600}
+.foot{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.score{font-family:var(--hand);font-size:26px;color:var(--accent);margin-right:auto;font-variant-numeric:tabular-nums}
+.btn{font:inherit;font-weight:600;border:2px solid var(--accent);border-radius:10px;padding:10px 16px;background:var(--accent);color:var(--on-accent);cursor:pointer}
+.btn.alt{background:transparent;color:var(--accent)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
+</style>
+<div class="wrap">
+  <header>
+    <span class="unit">Grammatica · Morfologia · pag. 151-153</span>
+    <h1>I modelli delle tre coniugazioni</h1>
+    <p class="intro">Scrivi la forma giusta sulla riga, poi premi Correggi. Scrivi anche gli accenti (amerò). Con “Nuovi verbi” l'esercizio cambia.</p>
+  </header>
+  <div class="total"><span id="totTxt"></span><div class="bar"><i id="totBar"></i></div></div>
+  <main id="stage" style="display:flex;flex-direction:column;gap:18px"></main>
+</div>
+<script>
+const ENDS={
+ 1:{ip:"o i a iamo ate ano",ii:"avo avi ava avamo avate avano",ir:"ai asti ò ammo aste arono",if:"erò erai erà eremo erete eranno",cp:"i i i iamo iate ino",ci:"assi assi asse assimo aste assero",dp:"erei eresti erebbe eremmo ereste erebbero",imp:"a ate",ger:"ando",pp:"ante",ps:"ato"},
+ 2:{ip:"o i e iamo ete ono",ii:"evo evi eva evamo evate evano",ir:"ei/etti esti é/ette emmo este erono/ettero",if:"erò erai erà eremo erete eranno",cp:"a a a iamo iate ano",ci:"essi essi esse essimo este essero",dp:"erei eresti erebbe eremmo ereste erebbero",imp:"i ete",ger:"endo",pp:"ente",ps:"uto"},
+ 3:{ip:"o i e iamo ite ono",ii:"ivo ivi iva ivamo ivate ivano",ir:"ii isti ì immo iste irono",if:"irò irai irà iremo irete iranno",cp:"a a a iamo iate ano",ci:"issi issi isse issimo iste issero",dp:"irei iresti irebbe iremmo ireste irebbero",imp:"i ite",ger:"endo",pp:"ente",ps:"ito"}};
+const AUX={pp:"ho hai ha abbiamo avete hanno",tp:"avevo avevi aveva avevamo avevate avevano",tr:"ebbi avesti ebbe avemmo aveste ebbero",fa:"avrò avrai avrà avremo avrete avranno",cpa:"abbia abbia abbia abbiamo abbiate abbiano",ct:"avessi avessi avesse avessimo aveste avessero",dpa:"avrei avresti avrebbe avremmo avreste avrebbero"};
+const TENSES=[
+ ["ip","indicativo presente"],["ii","indicativo imperfetto"],["ir","indicativo passato remoto"],["if","indicativo futuro semplice"],
+ ["pp*","indicativo passato prossimo"],["tp","indicativo trapassato prossimo"],["tr","indicativo trapassato remoto"],["fa","indicativo futuro anteriore"],
+ ["cp","congiuntivo presente"],["ci","congiuntivo imperfetto"],["cpa","congiuntivo passato"],["ct","congiuntivo trapassato"],
+ ["dp","condizionale presente"],["dpa","condizionale passato"],["imp","imperativo presente"],
+ ["infp","infinito passato"],["gerp","gerundio passato"],["ger","gerundio presente"],["ppres","participio presente"],["ps","participio passato"]];
+const PERS=["1ª persona singolare","2ª persona singolare","3ª persona singolare","1ª persona plurale","2ª persona plurale","3ª persona plurale"];
+const SPECIAL={
+ h:v=>`Nei verbi in -care e -gare si aggiunge la h davanti a e oppure i, per tenere il suono duro.`,
+ ci:v=>`Nei verbi in -ciare e -giare la i cade davanti a e oppure i.`,
+ gli:v=>`Nei verbi in -gliare la i cade solo davanti a un'altra i.`,
+ ii:v=>`In ${v} la i è accentata, quindi resta anche davanti a un'altra i (tu rinvii).`,
+ gn:v=>`Nei verbi in -gnare la i delle desinenze -iamo e -iate resta: regniamo, regniate.`,
+ isc:v=>`Questi verbi aggiungono -isc- al presente (1ª, 2ª, 3ª singolare e 3ª plurale).`,
+ cuc:v=>`Cucire tiene la i davanti ad a e o: cucio, cucia, cuciano.`};
+function verb(inf){const c={a:1,e:2,i:3}[inf.at(-3)];let s=inf.slice(0,-3),t="";
+ if(c===1){if(/[cg]are$/.test(inf))t="h";else if(/gliare$/.test(inf))t="gli";else if(/(rinviare|inviare|spiare)$/.test(inf)){t="ii";s+=""}else if(/[cg]iare$/.test(inf))t="ci";else if(/gnare$/.test(inf))t="gn"}
+ if(ISC.includes(inf))t="isc";if(inf==="cucire")t="cuc";
+ return{inf,c,s:s,t}}
+const ISC=["finire","capire","pulire","costruire","definire","stupire","preferire","spedire"];
+function attach(v,e){let s=v.s;const first=e[0],fi=/^[iìí]/.test(e),fe=/^[eèé]/.test(e);
+ if(v.t==="h"&&(fi||fe))return s+"h"+e;
+ if(v.t==="gli"&&fi)return s.slice(0,-1)+e;
+ if(v.t==="ci"&&(fi||fe))return s.slice(0,-1)+e;
+ if(v.t==="ii"&&e.startsWith("ia"))return s.slice(0,-1)+e;
+ if(v.t==="cuc"&&(first==="a"||first==="o"))return s+"i"+e;
+ return s+e}
+function form(v,tk,p){const E=ENDS[v.c],part=attach(v,E.ps);
+ const au=tk.replace("*","");
+ if(tk==="pp*"||AUX[tk])return[AUX[au].split(" ")[p]+" "+part];
+ if(tk==="infp")return["avere "+part];if(tk==="gerp")return["avendo "+part];
+ if(tk==="ps")return[part];if(tk==="ger")return[attach(v,E.ger)];if(tk==="ppres")return[attach(v,E.pp)];
+ if(tk==="imp"){const i=p===1?0:1;if(v.t==="isc"&&p===1)return[v.s+"isci"];return[attach(v,E.imp.split(" ")[i])]}
+ if(v.t==="isc"&&tk==="ip"&&[0,1,2,5].includes(p))return[v.s+["isco","isci","isce","","","iscono"][p]];
+ if(v.t==="isc"&&tk==="cp"&&[0,1,2,5].includes(p))return[v.s+["isca","isca","isca","","","iscano"][p]];
+ return E[tk].split(" ")[p].split("/").map(e=>attach(v,e))}
+const SETS=[
+ {title:"Scrivi la forma corrispondente alle indicazioni (prima coniugazione).",hint:"Modello: amare",verbs:"cantare parlare guardare portare lavare trovare chiamare comprare ascoltare saltare".split(" "),must:[["cp",4],["ci",5],["ir",0],["infp"]]},
+ {title:"Scrivi la forma corrispondente alle indicazioni (seconda coniugazione).",hint:"Modello: temere",verbs:"temere credere ricevere ripetere vendere battere premere tessere precedere cedere".split(" "),must:[["ci",5],["infp"],["ir",3],["imp",1]]},
+ {title:"Scrivi la forma corrispondente alle indicazioni (terza coniugazione).",hint:"Modello: servire. Attenzione ai verbi con -isc-, come finire: finisco, finisca.",verbs:"servire dormire sentire seguire vestire bollire cucire finire capire pulire costruire definire stupire preferire spedire".split(" "),must:[["cp",0,"isc"],["cp",5,"cucire"],["ip",2,"isc"],["ir",0]]},
+ {title:"Verbi con particolarità: attento alla h e alla i!",hint:"Come negli esercizi di pag. 153 e pag. 170.",verbs:"cercare giocare toccare pagare spiegare pregare legare comunicare cominciare lanciare mangiare assaggiare lasciare fasciare imbrogliare sbagliare tagliare rinviare inviare regnare disegnare consegnare sognare".split(" "),must:[["cp",4,"gn"],["if",0,"h"],["dp",2,"ci"],["ip",1,"ii"],["cp",1,"gli"],["ip",3,"h"]],spec:true}];
+const N=8;
+function pick(a){return a[Math.floor(Math.random()*a.length)]}
+function shuffle(a){a=[...a];for(let k=a.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a}
+function persFor(tk){return tk==="imp"?pick([1,4]):Math.floor(Math.random()*6)}
+function noPerson(tk){return["infp","gerp","ger","ppres","ps"].includes(tk)}
+function gen(set){const items=[],used=new Set(),usedT=new Set(),pool=shuffle(set.verbs);
+ const add=(inf,tk,p)=>{used.add(inf);usedT.add(tk);const v=verb(inf);if(p===undefined)p=persFor(tk);
+  items.push({v,tk,p,label:TENSES.find(t=>t[0]===tk)[1]+(noPerson(tk)?"":" "+PERS[p]),ans:form(v,tk,p)})};
+ for(const[tk,p,only]of set.must){const cand=pool.filter(i=>!used.has(i)&&(!only||only===i||verb(i).t===only));add(pick(cand.length?cand:pool),tk,p)}
+ const others=shuffle(TENSES.map(t=>t[0]).filter(t=>!set.must.some(m=>m[0]===t)));
+ while(items.length<N){const tk=others.pop()||pick(TENSES)[0];const cand=pool.filter(i=>!used.has(i));add(pick(cand.length?cand:pool),tk)}
+ return shuffle(items)}
+function strip(s){return s.normalize("NFD").replace(/[̀-ͯ]/g,"")}
+function clean(s){s=s.toLowerCase().trim().replace(/\s+/g," ").replace(/([aeiou])['’`]/g,(m,c)=>({a:"à",e:"è",i:"ì",o:"ò",u:"ù"})[c]);
+ return s.replace(/^(\(?che\)? )?(io|tu|egli|lui|lei|noi|voi|essi|loro) /,"").replace(/^\(?che\)? /,"")}
+function grade(typed,ans){const t=clean(typed);if(!t)return"no";if(ans.includes(t))return"ok";return ans.some(a=>strip(a)===strip(t))?"mid":"no"}
+const state=SETS.map(s=>({items:gen(s),done:false,score:0}));
+function totals(){let d=0,p=0;state.forEach(s=>{if(s.done){d+=s.items.length;p+=s.score}});const all=state.reduce((a,s)=>a+s.items.length,0);
+ document.getElementById("totTxt").textContent=d?`${p} giuste su ${d} corrette (${all} in tutto)`:`${all} forme da scrivere`;
+ document.getElementById("totBar").style.width=(d/all*100)+"%"}
+function render(k){const set=SETS[k],st=state[k];let el=document.getElementById("ex"+k);
+ if(!el){el=document.createElement("section");el.className="ex";el.id="ex"+k;document.getElementById("stage").append(el)}
+ el.innerHTML=`<h2><span class="num">${k+1}.</span>${set.title}</h2><p class="hint">${set.hint}</p><ol>${st.items.map((it,n)=>`<li id="r${k}_${n}"><label class="ask" for="i${k}_${n}"><b>${it.v.inf}</b>, ${it.label}:</label><input id="i${k}_${n}" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="next"><div class="after"></div></li>`).join("")}</ol><div class="foot"><span class="score" id="s${k}"></span><button class="btn" id="c${k}">Correggi</button><button class="btn alt" id="n${k}">Nuovi verbi</button></div>`;
+ st.items.forEach((_,n)=>{const inp=document.getElementById(`i${k}_${n}`);inp.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();const nx=document.getElementById(`i${k}_${n+1}`);nx?nx.focus():document.getElementById("c"+k).focus()}})});
+ document.getElementById("c"+k).addEventListener("click",()=>check(k));
+ document.getElementById("n"+k).addEventListener("click",()=>{state[k]={items:gen(set),done:false,score:0};render(k);totals();document.getElementById("i"+k+"_0").focus()})}
+function check(k){const st=state[k];if(st.done)return;let sc=0;
+ st.items.forEach((it,n)=>{const inp=document.getElementById(`i${k}_${n}`),li=document.getElementById(`r${k}_${n}`),g=grade(inp.value,it.ans);inp.readOnly=true;li.className=g;
+  if(g==="ok")sc++;else{const a=it.ans.join(" oppure ");const rule=SPECIAL[it.v.t]&&(SETS[k].spec||it.v.t==="isc"||it.v.t==="cuc")?" "+SPECIAL[it.v.t](it.v.inf):"";
+   li.querySelector(".after").innerHTML=`<div class="fb">${g==="mid"?`Quasi: manca l'accento giusto. Si scrive <strong>${a}</strong>.`:`Si scrive <strong>${a}</strong>.`}${rule}</div>`}});
+ st.done=true;st.score=sc;document.getElementById("s"+k).textContent=`${sc} / ${st.items.length}`;document.getElementById("c"+k).hidden=true;totals()}
+SETS.forEach((_,k)=>render(k));totals();
+</script>
+
+</body></html>
