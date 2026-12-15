@@ -1,6 +1,14 @@
 [
  {
   "per": "2026-12-16",
+  "materia": "Geografia",
+  "argomento": "Regioni italiane",
+  "titolo": "Lombardia: ripasso",
+  "descrizione": "Domande, esempi ed esercizi",
+  "file": "lombardia-2026-12-16.html"
+ },
+ {
+  "per": "2026-12-16",
   "creato": true,
   "materia": "Geografia",
   "argomento": "Ambiente fisico",
