@@ -2,6 +2,15 @@
  {
   "per": "2026-12-16",
   "creato": true,
+  "materia": "Geografia",
+  "argomento": "Ambiente fisico",
+  "titolo": "Forze della Terra, Europa e clima",
+  "descrizione": "Domande, esempi ed esercizi",
+  "file": "geografia-2026-12-16.html"
+ },
+ {
+  "per": "2026-12-16",
+  "creato": true,
   "materia": "Tecnologia",
   "argomento": "Materiali",
   "titolo": "La carta",
