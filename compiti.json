@@ -1,6 +1,14 @@
 [
  {
   "per": "2026-12-21",
+  "materia": "Scienze motorie",
+  "argomento": "Il movimento",
+  "titolo": "Conosciamo il movimento",
+  "descrizione": "Domande, esempi ed esercizi",
+  "file": "motoria-2026-12-21.html"
+ },
+ {
+  "per": "2026-12-21",
   "materia": "Inglese",
   "argomento": "Grammar",
   "titolo": "Verbo be, plurali e aggettivi",
@@ -8,12 +16,12 @@
   "file": "inglese-be-plurali-aggettivi-2026-12-21.html"
  },
  {
-   "per": "2026-12-17",
-   "materia": "Tecnologia",
-   "argomento": "Materiali",
-   "titolo": "Il legno",
-   "descrizione": "Domande, esempi ed esercizi",
-   "file": "legno-2026-12-17.html"
+  "per": "2026-12-17",
+  "materia": "Tecnologia",
+  "argomento": "Materiali",
+  "titolo": "Il legno",
+  "descrizione": "Domande, esempi ed esercizi",
+  "file": "legno-2026-12-17.html"
  },
  {
   "per": "2026-12-16",
