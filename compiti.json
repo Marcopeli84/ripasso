@@ -1,6 +1,14 @@
 [
  {
   "per": "2027-01-07",
+  "materia": "Storia",
+  "argomento": "Medioevo",
+  "titolo": "Cavalieri, curtis e città",
+  "descrizione": "Schema illustrato, domande ed esercizi",
+  "file": "medioevo-2027-01-07.html"
+ },
+ {
+  "per": "2027-01-07",
   "materia": "Geografia",
   "argomento": "Ambiente fisico",
   "titolo": "Terra, Europa e clima",
