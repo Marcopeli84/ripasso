@@ -1,5 +1,21 @@
 [
  {
+  "per": "2027-01-07",
+  "materia": "Geografia",
+  "argomento": "Regioni italiane",
+  "titolo": "Trentino-Alto Adige",
+  "descrizione": "Domande, esempi ed esercizi",
+  "file": "trentino-2027-01-07.html"
+ },
+ {
+  "per": "2027-01-07",
+  "materia": "Geografia",
+  "argomento": "Regioni italiane",
+  "titolo": "Friuli Venezia Giulia",
+  "descrizione": "Domande, esempi ed esercizi",
+  "file": "friuli-2027-01-07.html"
+ },
+ {
   "per": "2026-12-21",
   "materia": "Scienze motorie",
   "argomento": "Il movimento",
